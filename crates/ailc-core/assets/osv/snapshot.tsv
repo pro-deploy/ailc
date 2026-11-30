@@ -1,4 +1,4 @@
-# ailc-osv-snapshot	generated_at=2026-11-23	count=68137
+# ailc-osv-snapshot	generated_at=2026-11-30	count=68293
 # поля: id	ecosystem	package	introduced	fixed	severity	summary
 # источник: официальные выгрузки OSV.dev, сборка tools/update-osv.py, записи о вредоносных пакетах (MAL-*) исключены
 CVE-2026-65601	Go	Traefik	3.7.0	3.7.7	MEDIUM	Traefik Gateway API HTTPRoute BackendRef ExtensionRef Namespace Confusion
@@ -545,7 +545,6 @@ CVE-2026-61625	Go	github.com/VictoriaMetrics/VictoriaMetrics	1.137.0	1.146.0	MED
 CVE-2022-26533	Go	github.com/Xhofe/alist	2.0.10	2.1.1	MEDIUM	Cross-site Scripting in Alist
 CVE-2021-28484	Go	github.com/Yubico/yubihsm-connector	0	3.0.1	HIGH	Infinite loop in Yubico yubihsm-connector
 CVE-2025-68927	Go	github.com/abhinavxd/libredesk	0	0.8.6-beta	HIGH	Libredesk has Improper Neutralization of  HTML Tags in a Web Page
-CVE-2026-26957	Go	github.com/abhinavxd/libredesk	0	1.0.2-0.20260215211005-727213631ce6	MEDIUM	Libredesk has a SSRF Vulnerability in Webhooks in github.com/abhinavxd/libredesk
 CVE-2026-29791	Go	github.com/agentgateway/agentgateway	0	0.12.0	MEDIUM	Agentgateway is missing parameter sanitization in MCP to OpenAPI conversion
 CVE-2014-125055	Go	github.com/agnivade/easy-scrypt	0	1.0.0	MEDIUM	easy-scrypt Observable Timing Discrepancy vulnerability
 CVE-2026-39961	Go	github.com/aiven/aiven-operator	0.31.0	0.37.0	MEDIUM	Aiven Operator has cross-namespace secret exfiltration via ClickhouseUser connInfoSecretSource
@@ -989,6 +988,7 @@ CVE-2026-46668	Go	github.com/authzed/spicedb	1.15.0	1.52.0	LOW	SpiceDB: Caveat s
 CVE-2026-55866	Go	github.com/authzed/spicedb	1.34.0	1.54.0	LOW	SpiceDB: Checks involving relations with caveats can result in unconditional permission when conditional permission is…
 GHSA-vhvq-fv9f-wh4q	Go	github.com/authzed/spicedb	1.29.3	1.49.1	LOW	LookupResources Cursor section tampering can crash SpiceDB process via tuple.MustParse panic
 GO-2026-4465	Go	github.com/authzed/spicedb	0	1.49.1	MEDIUM	LookupResources Cursor section tampering can crash SpiceDB process via tuple.MustParse panic in github.com/authzed/spic…
+GO-2026-6992	Go	github.com/authzed/spicedb	1.40.0	1.57.1	MEDIUM	Expired relationships included in permission checks in github.com/authzed/spicedb
 CVE-2026-30924	Go	github.com/autobrr/qui	0	1.15.0	CRITICAL	qui CORS Misconfiguration: Arbitrary Origins Trusted
 CVE-2022-23511	Go	github.com/aws/amazon-cloudwatch-agent	0	1.247355.0	HIGH	Amazon CloudWatch Agent for Windows has Privilege Escalation Vector
 CVE-2025-9039	Go	github.com/aws/amazon-ecs-agent	0.0.3	1.97.1	MEDIUM	Information Disclosure in Amazon ECS Container Agent
@@ -1207,6 +1207,14 @@ GHSA-qx75-2p3r-pwm5	Go	github.com/canonical/lxd	0	0.0.0-20260630083100-c5184be31
 GHSA-vghh-5rfx-xhq8	Go	github.com/canonical/lxd	0	0.0.0-20260630083100-c5184be310b1	CRITICAL	LXD has arbitrary file read+write on host via rootfs/ symlink in malicious image
 GHSA-x9qq-236j-gj97	Go	github.com/canonical/lxd	0.0.0-20230920084527-cbe39c5d3f14	0.0.0-20240118092008-ce1bd0dd37bb	LOW	Canonical LXD documentation improvement to make clear restricted.devices.disk=allow without restricted.devices.disk.pat…
 GHSA-x9qq-236j-gj97	Go	github.com/canonical/lxd	5.19.0	5.20.0	LOW	Canonical LXD documentation improvement to make clear restricted.devices.disk=allow without restricted.devices.disk.pat…
+GO-2026-6929	Go	github.com/canonical/lxd	0	0.0.0-20260626085134-124f90100640	MEDIUM	LXD has arbitrary file write on host via exec-output symlink in crafted image in github.com/canonical/lxd
+GO-2026-6930	Go	github.com/canonical/lxd	0	0.0.0-20260203144152-d1c8ba15d160	MEDIUM	LXD has arbitrary file read+write on host via templates/ symlink in malicious image in github.com/canonical/lxd
+GO-2026-6932	Go	github.com/canonical/lxd	0	0.0.0-20260630083100-c5184be310b1	MEDIUM	LXD has restricted project bypass leading to arbitrary command execution in github.com/canonical/lxd
+GO-2026-6933	Go	github.com/canonical/lxd	0	0.0.0-20260630083100-c5184be310b1	MEDIUM	LXD has project restriction bypass for custom volume copy across projects in github.com/canonical/lxd
+GO-2026-6934	Go	github.com/canonical/lxd	0	0.0.0-20260630083100-c5184be310b1	MEDIUM	LXD has argument injection in backup compression algorithm leading to AFW and ACE in github.com/canonical/lxd
+GO-2026-6936	Go	github.com/canonical/lxd	0	0.0.0-20260630083100-c5184be310b1	MEDIUM	LXD has arbitrary file write on client due to trusted image hash in github.com/canonical/lxd
+GO-2026-6937	Go	github.com/canonical/lxd	0	0.0.0-20260630083100-c5184be310b1	MEDIUM	LXD has project restriction bypass in instance copy across projects in github.com/canonical/lxd
+GO-2026-6938	Go	github.com/canonical/lxd	0	0.0.0-20260630083100-c5184be310b1	MEDIUM	LXD has arbitrary file read+write on host via rootfs/ symlink in malicious image in github.com/canonical/lxd
 CVE-2026-10720	Go	github.com/canonical/microceph/microceph	0	0.0.0-20260609072127-5c2760d8fb76	MEDIUM	Canonical MicroCeph: path traversal issue in the remote-import AP
 CVE-2024-3250	Go	github.com/canonical/pebble	0	1.1.1	MEDIUM	Pebble service manager's file pull API allows access by any user
 CVE-2024-3250	Go	github.com/canonical/pebble	1.2.0	1.4.2	MEDIUM	Pebble service manager's file pull API allows access by any user
@@ -1392,6 +1400,7 @@ CVE-2024-54132	Go	github.com/cli/cli/v2	0	2.63.1	MEDIUM	Downloading malicious Gi
 CVE-2025-25204	Go	github.com/cli/cli/v2	2.49.0	2.67.0	MEDIUM	`gh attestation verify` returns incorrect exit code during verification if no attestations are present
 CVE-2026-45803	Go	github.com/cli/cli/v2	0	2.92.0	LOW	GitHub CLI: GitHub Actions log output in `gh run view` allows terminal escape sequence injection
 CVE-2026-48501	Go	github.com/cli/cli/v2	0	2.93.0	HIGH	GitHub CLI has an incorrect authorization header in API requests to TUF repository mirrors via `gh attestation`, `gh re…
+CVE-2026-59831	Go	github.com/cli/cli/v2	2.10.0	2.96.0	MEDIUM	GitHub CLI gh codespace jupyter may allow code execution via unvalidated URLs from malicious Codespaces
 CVE-2026-64652	Go	github.com/cli/cli/v2	0	2.97.0	LOW	GitHub CLI partially discloses authentication tokens in `gh auth status` output
 CVE-2026-64653	Go	github.com/cli/cli/v2	0	2.97.0	LOW	GitHub CLI allows path traversal through unescaped request URL components
 CVE-2026-64655	Go	github.com/cli/cli/v2	0	2.97.0	LOW	GitHub CLI allows attestation verification bypass through unescaped regex metacharacters
@@ -1399,6 +1408,7 @@ CVE-2024-53859	Go	github.com/cli/go-gh/v2	0	2.11.1	MEDIUM	`auth.TokenForHost` vi
 CVE-2025-48938	Go	github.com/cli/go-gh/v2	0	2.12.1	MEDIUM	Prevent GitHub CLI and extensions from executing arbitrary commands from compromised GitHub Enterprise Server
 CVE-2025-24786	Go	github.com/clidey/whodb/core	0	0.0.0-20250127172032-547336ac73c8	CRITICAL	WhoDB has a path traversal opening Sqlite3 database
 CVE-2025-24787	Go	github.com/clidey/whodb/core	0	0.0.0-20250127202645-8d67b767e005	HIGH	WhoDB allows parameter injection in DB connection URIs leading to local file inclusion
+GO-2024-3350	Go	github.com/clidey/whodb/core	0	0.0.0-20241219102844-e8b608d35422	MEDIUM	WhoDB allows unbounded memory consumption in authentication middleware in github.com/clidey/whodb/core
 CVE-2024-28110	Go	github.com/cloudevents/sdk-go/v2	0	2.15.2	HIGH	Go SDK for CloudEvents's use of WithRoundTripper to create a Client leaks credentials
 CVE-2021-3761	Go	github.com/cloudflare/cfrpki	0	1.3.0	HIGH	OctoRPKI lacks contextual out-of-bounds check when validating RPKI ROA maxLength values
 CVE-2021-3907	Go	github.com/cloudflare/cfrpki	0	1.4.3	LOW	Path traversal in github.com/cloudflare/cfrpki/cmd/octorpki
@@ -1744,6 +1754,11 @@ CVE-2024-1753	Go	github.com/containers/buildah	1.35.0	1.35.1	HIGH	Container esca
 CVE-2024-9407	Go	github.com/containers/buildah	0	1.37.4	MEDIUM	Improper Input Validation in Buildah and Podman
 CVE-2024-9675	Go	github.com/containers/buildah	0	1.38.0	MEDIUM	Buildah allows arbitrary directory mount
 CVE-2024-9675	Go	github.com/containers/buildah	0	1.37.1	MEDIUM	Buildah allows arbitrary directory mount in github.com/containers/buildah
+CVE-2025-4953	Go	github.com/containers/buildah	0	1.27.6	MEDIUM	Podman Creates Temporary File with Insecure Permissions in github.com/containers/podman
+CVE-2025-4953	Go	github.com/containers/buildah	1.28.0	1.33.12	MEDIUM	Podman Creates Temporary File with Insecure Permissions in github.com/containers/podman
+CVE-2025-4953	Go	github.com/containers/buildah	1.34.0	1.35.5	MEDIUM	Podman Creates Temporary File with Insecure Permissions in github.com/containers/podman
+CVE-2025-4953	Go	github.com/containers/buildah	1.36.0	1.37.6	MEDIUM	Podman Creates Temporary File with Insecure Permissions in github.com/containers/podman
+CVE-2025-4953	Go	github.com/containers/buildah	1.38.0	1.38.1	MEDIUM	Podman Creates Temporary File with Insecure Permissions in github.com/containers/podman
 CVE-2026-44517	Go	github.com/containers/buildah	1.38.1	1.43.2	MEDIUM	Build breakout using malicious Containerfile and Git Smart HTTP server or GitHub release tar archive
 CVE-2024-9341	Go	github.com/containers/common	0	0.60.4	MEDIUM	Link Following in github.com/containers/common
 CVE-2019-10214	Go	github.com/containers/image	0	3.0.0	MEDIUM	containers/image library Insufficiently Protects Credentials
@@ -1777,6 +1792,7 @@ CVE-2024-9407	Go	github.com/containers/podman/v4	0	5.2.4	MEDIUM	Improper Input V
 CVE-2026-94603	Go	github.com/containers/podman/v4	4.4.0	5.8.8	CRITICAL	Podman: The `podman run` command can be instructed to disable almost all sandboxing by image annotation
 CVE-2024-1753	Go	github.com/containers/podman/v5	0	5.0.1	MEDIUM	Podman affected by CVE-2024-1753 container escape at build time
 CVE-2024-9407	Go	github.com/containers/podman/v5	0	5.2.4	MEDIUM	Improper Input Validation in Buildah and Podman
+CVE-2025-4953	Go	github.com/containers/podman/v5	0	5.3.2	MEDIUM	Podman Creates Temporary File with Insecure Permissions in github.com/containers/podman
 CVE-2025-6032	Go	github.com/containers/podman/v5	0	5.5.2	HIGH	Podman Improper Certificate Validation; machine missing TLS verification
 CVE-2025-9566	Go	github.com/containers/podman/v5	0	5.6.1	HIGH	podman kube play symlink traversal vulnerability
 CVE-2026-19730	Go	github.com/containers/podman/v5	5.7.0	5.8.6	MEDIUM	podman quadlet install --replace does not fully replace the old file
@@ -1940,6 +1956,7 @@ CVE-2020-27846	Go	github.com/crewjam/saml	0	0.4.3	CRITICAL	XML Processing error 
 CVE-2022-41912	Go	github.com/crewjam/saml	0	0.4.9	CRITICAL	crewjam/saml vulnerable to signature bypass via multiple Assertion elements due to improper authentication
 CVE-2023-28119	Go	github.com/crewjam/saml	0	0.4.13	HIGH	crewjam/saml vulnerable to Denial Of Service Via Deflate Decompression Bomb
 CVE-2023-45683	Go	github.com/crewjam/saml	0	0.4.14	HIGH	Cross-site Scripting via missing Binding syntax validation
+GO-2026-6909	Go	github.com/crewjam/saml	0	0.5.2	MEDIUM	Nil-pointer panic in validateAssertion and namespace-blind Subject.NameID in github.com/crewjam/saml
 CVE-2022-0532	Go	github.com/cri-o/cri-o	0	1.23.1	MEDIUM	Incorrect Permission Assignment for Critical Resource in CRI-O
 CVE-2022-0811	Go	github.com/cri-o/cri-o	1.19.0	1.19.6	HIGH	Code Injection in CRI-O
 CVE-2022-0811	Go	github.com/cri-o/cri-o	1.20.0	1.20.7	HIGH	Code Injection in CRI-O
@@ -2033,6 +2050,9 @@ CVE-2024-35223	Go	github.com/dapr/dapr	1.13.0	1.13.3	MEDIUM	Dapr API Token Expos
 CVE-2026-41491	Go	github.com/dapr/dapr	1.16.0-rc.1	1.16.14	HIGH	Dapr: Service Invocation path traversal ACL bypass
 CVE-2026-41491	Go	github.com/dapr/dapr	1.17.0-rc.1	1.17.5	HIGH	Dapr: Service Invocation path traversal ACL bypass
 CVE-2026-41491	Go	github.com/dapr/dapr	1.3.0	1.15.14	HIGH	Dapr: Service Invocation path traversal ACL bypass
+GO-2026-6990	Go	github.com/dapr/dapr	1.11.0	1.17.18	MEDIUM	Operator discloses resources and secrets scoped to other apps in github.com/dapr/dapr
+GO-2026-6990	Go	github.com/dapr/dapr	1.18.0-rc.1	1.18.9	MEDIUM	Operator discloses resources and secrets scoped to other apps in github.com/dapr/dapr
+GO-2026-6990	Go	github.com/dapr/dapr	1.19.0-rc.1	1.19.0-rc.7	MEDIUM	Operator discloses resources and secrets scoped to other apps in github.com/dapr/dapr
 CVE-2026-41422	Go	github.com/daptin/daptin	0	0.11.4	HIGH	Daptin: SQL injection via unvalidated goqu.L() calls in aggregate API
 CVE-2026-44349	Go	github.com/daptin/daptin	0	0.11.5	HIGH	Daptin fuzzy search injects unvalidated column name into raw SQL
 CVE-2026-77367	Go	github.com/daptin/daptin	0	0.12.30	CRITICAL	Daptin: Unauthenticated SQL Injection via the `sort` query parameter on every entity list endpoint
@@ -2075,6 +2095,7 @@ CVE-2026-48031	Go	github.com/dhax/go-base	0	0.0.0-20260517152733-cc82b9740fa6	CR
 CVE-2020-29242	Go	github.com/dhowden/tag	0	0.0.0-20201120070457-d52dcb253c63	MEDIUM	dhowden tag panic due to out-of-bounds read
 CVE-2016-15005	Go	github.com/dinever/golf	0	0.3.0	HIGH	Golf may allow attacker to bypass CSRF protections due to weak PRNG
 CVE-2023-2253	Go	github.com/distribution/distribution	0	2.8.2-beta.1+incompatible	MEDIUM	Memory exhaustion in github.com/distribution/distribution
+CVE-2026-85747	Go	github.com/distribution/distribution	0	2.8.4-0.20260923142519-db037680f2ac+incompatible	MEDIUM	Distribution: Client does not verify returned content against requested digest in github.com/distribution/distribution
 CVE-2026-33540	Go	github.com/distribution/distribution/v3	0	3.1.0	HIGH	Distribution affected by pull-through cache credential exfiltration via www-authenticate bearer realm
 CVE-2026-35172	Go	github.com/distribution/distribution/v3	0	3.1.0	HIGH	Distribution: stale blob access resurrection via repo-scoped redis descriptor cache invalidation
 CVE-2026-41888	Go	github.com/distribution/distribution/v3	0	3.1.1	MEDIUM	Distribution's tag deletion bypasses `storage.delete.enabled` configuration
@@ -2090,6 +2111,7 @@ CVE-2025-15558	Go	github.com/docker/compose/v5	0	5.1.0	MEDIUM	Docker CLI Plugins
 CVE-2017-11468	Go	github.com/docker/distribution	0	2.7.0-rc.0	HIGH	Docker Registry has Allocation of Resources Without Limits or Throttling
 CVE-2017-11468	Go	github.com/docker/distribution	0	2.7.0-rc.0+incompatible	MEDIUM	Uncontrolled resource allocation in github.com/docker/distribution
 CVE-2023-2253	Go	github.com/docker/distribution	0	2.8.2-beta.1	HIGH	distribution catalog API endpoint can lead to OOM via malicious user input
+CVE-2026-85747	Go	github.com/docker/distribution	0	2.8.4-0.20260923142519-db037680f2ac+incompatible	MEDIUM	Distribution: Client does not verify returned content against requested digest in github.com/distribution/distribution
 GHSA-qq97-vm5h-rrhg	Go	github.com/docker/distribution	0	2.8.0	LOW	OCI Manifest Type Confusion Issue
 GO-2022-0379	Go	github.com/docker/distribution	0	2.8.0+incompatible	MEDIUM	Type confusion in github.com/docker/distribution
 CVE-2014-3499	Go	github.com/docker/docker	0	1.0.1	HIGH	Privilege Escalation in Docker
@@ -2278,6 +2300,7 @@ CVE-2026-44473	Go	github.com/ellanetworks/core	0	1.10.0	HIGH	Ella Core Vulnerabl
 CVE-2026-44474	Go	github.com/ellanetworks/core	0	1.10.0	LOW	Ella Core has handover failures during concurrent Security Mode Command
 CVE-2026-44475	Go	github.com/ellanetworks/core	0	1.10.0	MEDIUM	Ella Core has a UE Security Capability bypass on NGAP PathSwitchRequest
 CVE-2021-41088	Go	github.com/elves/elvish	0	0.14.0	HIGH	Elvish vulnerable to remote code execution via the web UI backend
+GO-2026-7029	Go	github.com/emersion/go-smtp	0.15.0	0.25.1	MEDIUM	Unbounded memory allocation during BDAT transaction in github.com/emersion/go-smtp
 CVE-2025-68274	Go	github.com/emiago/sipgo	0	1.0.0-alpha-1	MEDIUM	SIPGO is Vulnerable to Response DoS via Nil Pointer Dereference in github.com/emiago/sipgo
 CVE-2025-68274	Go	github.com/emiago/sipgo	0.3.0	1.0.0-alpha-1	HIGH	SIPGO is Vulnerable to Response DoS via Nil Pointer Dereference
 CVE-2026-58268	Go	github.com/emiago/sipgo	0	1.4.1	HIGH	SIPGO: DoS via unvalidated Content-Length in the stream parser
@@ -2345,6 +2368,7 @@ CVE-2025-50180	Go	github.com/esm-dev/esm.sh	0	0.0.0-20250616164159-0593516c4cfa	
 CVE-2025-59342	Go	github.com/esm-dev/esm.sh	0	136.1	MEDIUM	esm.sh has arbitrary file write via path traversal in `X-Zone-Id` header
 CVE-2025-65025	Go	github.com/esm-dev/esm.sh	0	0.0.0-20251117232647-9d77b88c3207	HIGH	esm.sh CDN service has arbitrary file write via tarslip
 CVE-2025-65026	Go	github.com/esm-dev/esm.sh	0	0.0.0-20251118065157-87d2f6497574	MEDIUM	esm.sh CDN service has JS Template Literal Injection in CSS-to-JavaScript
+CVE-2026-102657	Go	github.com/esm-dev/esm.sh	0	0.2.0	MEDIUM	esm.sh: web.NewHandler allows arbitrary file read via encoded dot-segment path traversal in github.com/esm-dev/esm.sh
 CVE-2026-23644	Go	github.com/esm-dev/esm.sh	0	0.0.0-20260116051925-c62ab83c589e	HIGH	esm.sh has a path traversal in extractPackageTarball enables file writes from malicious packages
 CVE-2026-27730	Go	github.com/esm-dev/esm.sh	0	0.0.0-20250616164159-0593516c4cfa	HIGH	esm.sh has SSRF localhost/private-network bypass in `/http(s)` module route
 CVE-2026-44593	Go	github.com/esm-dev/esm.sh	0	0.0.0-20260508100112-1960055e1d53	HIGH	esm.sh: Legacy Route Path Traversal Can Lead to RCE
@@ -2855,6 +2879,7 @@ CVE-2025-11065	Go	github.com/go-viper/mapstructure/v2	0	2.4.0	MEDIUM	go-viper's 
 GHSA-fv92-fjc5-jj9h	Go	github.com/go-viper/mapstructure/v2	0	2.3.0	MEDIUM	mapstructure May Leak Sensitive Information in Logs When Processing Malformed Data
 GO-2025-3787	Go	github.com/go-viper/mapstructure/v2	0	2.3.0	MEDIUM	May leak sensitive information in logs when processing malformed data in github.com/go-viper/mapstructure
 CVE-2019-25073	Go	github.com/goadesign/goa	0	1.4.3	HIGH	Goa vulnerable to path traversal
+GO-2026-6940	Go	github.com/gobwas/ws	0	1.5.0	MEDIUM	Unbounded allocation from peer-declared frame length in github.com/gobwas/ws
 CVE-2020-15111	Go	github.com/gofiber/fiber	0	1.12.6	MEDIUM	CRLF vulnerability in Fiber
 CVE-2024-38513	Go	github.com/gofiber/fiber	0	2.52.5	CRITICAL	Session Middleware Token Injection Vulnerability
 CVE-2026-53624	Go	github.com/gofiber/fiber	0	3.4.0	MEDIUM	GoFiber never set HSTS header in helmet middleware due to incorrect protocol check
@@ -3031,7 +3056,8 @@ CVE-2017-20146	Go	github.com/gorilla/handlers	0	1.3.0	CRITICAL	gorilla/handlers 
 CVE-2024-37298	Go	github.com/gorilla/schema	0	1.4.1	HIGH	Potential memory exhaustion attack due to sparse slice deserialization
 CVE-2020-27813	Go	github.com/gorilla/websocket	0	1.4.1	HIGH	Integer overflow in github.com/gorilla/websocket
 GHSA-w67g-5rqw-f597	Go	github.com/gorilla/websocket	0	1.5.3	MEDIUM	Gorilla WebSocket Uses Cryptographically Weak PRNG for WebSocket Mask Key
-GO-2026-6278	Go	github.com/gorilla/websocket	0	1.5.3	MEDIUM	Gorilla WebSocket Uses Cryptographically Weak PRNG for WebSocket Mask Key in github.com/gorilla/websocket
+GO-2026-6278	Go	github.com/gorilla/websocket	0	1.5.1	MEDIUM	Gorilla WebSocket Uses Cryptographically Weak PRNG for WebSocket Mask Key in github.com/gorilla/websocket
+GO-2026-6278	Go	github.com/gorilla/websocket	1.5.3	1.5.4-0.20240701034025-d67f41855da4	MEDIUM	Gorilla WebSocket Uses Cryptographically Weak PRNG for WebSocket Mask Key in github.com/gorilla/websocket
 CVE-2026-54638	Go	github.com/gotd/td	0	0.145.1	HIGH	td has pre-auth denial of service via unbounded memory allocation in proto.UnencryptedMessage.Decode
 CVE-2024-21527	Go	github.com/gotenberg/gotenberg/v8	0	8.1.0	MEDIUM	CVE-2024-21527 in github.com/gotenberg/gotenberg
 CVE-2026-27018	Go	github.com/gotenberg/gotenberg/v8	0	8.29.0	HIGH	Gotenberg has Chromium deny-list bypass via case-insensitive URL scheme (bypass of GHSA-rh2x-ccvw-q7r3)
@@ -3039,11 +3065,18 @@ CVE-2026-35458	Go	github.com/gotenberg/gotenberg/v8	0	8.30.0	HIGH	Gotenberg Vuln
 CVE-2026-39383	Go	github.com/gotenberg/gotenberg/v8	8.29.1	8.31.0	MEDIUM	Gotenberg Vulnerable to Unauthenticated SSRF via Unfiltered Webhook URL
 CVE-2026-40280	Go	github.com/gotenberg/gotenberg/v8	0	8.31.0	HIGH	Gotenberg has case-insensitive URL scheme that bypasses webhook and downloadFrom deny-list SSRF protection
 CVE-2026-40281	Go	github.com/gotenberg/gotenberg/v8	0	8.31.0	CRITICAL	Gotenberg has ExifTool stdin argument injection via metadata value newlines (bypass of key sanitization fix)
+CVE-2026-40893	Go	github.com/gotenberg/gotenberg/v8	0	8.31.0	MEDIUM	ExifTool dangerous tag blocklist bypass via group-prefixed tag names in github.com/gotenberg/gotenberg
+CVE-2026-42589	Go	github.com/gotenberg/gotenberg/v8	0	8.31.0	MEDIUM	Gotenberg has Unauthenticated RCE via ExifTool Metadata Key Injection in github.com/gotenberg/gotenberg
+CVE-2026-42590	Go	github.com/gotenberg/gotenberg/v8	0	8.30.0	MEDIUM	Gotenberg's ExifTool group-prefix syntax bypasses dangerous-tag blocklist in github.com/gotenberg/gotenberg
+CVE-2026-42591	Go	github.com/gotenberg/gotenberg/v8	0	8.32.0	MEDIUM	Gotenberg has a Server-Side Request Forgery (SSRF) Issue in github.com/gotenberg/gotenberg
+CVE-2026-42592	Go	github.com/gotenberg/gotenberg/v8	0	8.32.0	MEDIUM	Gotenberg's DNS rebinding bypasses SSRF validation on Chromium URL conversion routes in github.com/gotenberg/gotenberg
+CVE-2026-42593	Go	github.com/gotenberg/gotenberg/v8	0	8.32.0	MEDIUM	Arbitrary PDF read via stampExpression and watermarkExpression in github.com/gotenberg/gotenberg
 CVE-2026-42594	Go	github.com/gotenberg/gotenberg/v8	0	8.32.0	HIGH	Gotenberg has an unauthenticated denial of service via echo.Context pool reuse in webhook async goroutine
 CVE-2026-42595	Go	github.com/gotenberg/gotenberg/v8	0	8.32.0	HIGH	Gotenberg: Server-Side Request Forgery via Chromium URL Endpoint with Redirect-Based Deny-List Bypass
 CVE-2026-42596	Go	github.com/gotenberg/gotenberg/v8	0	8.32.0	CRITICAL	Gotenberg vulnerable to unauthenticated SSRF via default deny-list bypass in downloadFrom and webhook
 CVE-2026-42597	Go	github.com/gotenberg/gotenberg/v8	0	8.32.0	MEDIUM	Gotenberg allows Chromium URL conversion routes to read arbitrary files under /tmp via file:// scheme
 CVE-2026-44829	Go	github.com/gotenberg/gotenberg/v8	0	8.33.0	HIGH	Gotenberg has path traversal in zip entry name via Windows-style separators in upload filename
+CVE-2026-45741	Go	github.com/gotenberg/gotenberg/v8	0	8.33.0	MEDIUM	SSRF deny-list bypass in IsPublicIP via IPv6 prefixes in github.com/gotenberg/gotenberg
 CVE-2026-45742	Go	github.com/gotenberg/gotenberg/v8	8.10.0	8.33.0	HIGH	Gotenberg has a Race Condition via Multipart `downloadFrom` Handling
 CVE-2026-55229	Go	github.com/gotenberg/gotenberg/v8	0	8.34.0	HIGH	Gotenberg: SSRF via LibreOffice document processing
 GHSA-qmwh-9m9c-h36m	Go	github.com/gotenberg/gotenberg/v8	0	8.30.0	HIGH	Gotenberg has incomplete fix for ExifTool arbitrary file write: case-insensitive bypass and missing HardLink/SymLink ta…
@@ -3590,7 +3623,8 @@ CVE-2018-17572	Go	github.com/influxdata/influxdb	0	0.9.6	MEDIUM	InfluxDB Reflect
 CVE-2019-20933	Go	github.com/influxdata/influxdb	0	1.7.6	CRITICAL	Improper Authentication in InfluxDB
 CVE-2026-71493	Go	github.com/infracost/infracost	0	0.10.45	MEDIUM	Infracost: Arbitrary file read via config-template readFile symlink traversal
 CVE-2026-71494	Go	github.com/infracost/infracost	0	0.10.45	MEDIUM	Infracost: Terraform Cloud and registry token disclosure via unvalidated hostname
-GO-2026-6237	Go	github.com/insomniacslk/dhcp	0	0.0.0-20260719225207-c76316d4aa82	MEDIUM	Denial of service via malformed IPv4 packet in github.com/insomniacslk/dhcp
+GHSA-jp3c-6v3g-mpxv	Go	github.com/insomniacslk/dhcp	0.0.0-20190522091526-5dce45b2b680	0.0.0-20260719225207-c76316d4aa82	HIGH	github.com/insomniacslk/dhcp permits denial of service through a malformed IPv4 payload length
+GO-2026-6237	Go	github.com/insomniacslk/dhcp	0.0.0-20190522091526-5dce45b2b680	0.0.0-20260719225207-c76316d4aa82	MEDIUM	Denial of service via malformed IPv4 packet in github.com/insomniacslk/dhcp
 CVE-2026-24905	Go	github.com/inspektor-gadget/inspektor-gadget	0	0.51.1	MEDIUM	Inspektor Gadget: Command Injection via malicious buildOptions manipulation
 CVE-2026-25996	Go	github.com/inspektor-gadget/inspektor-gadget	0	0.49.1	MEDIUM	Inspektor Gadget uses unsanitized ANSI Escape Sequences In `columns` Output Mode
 CVE-2026-44778	Go	github.com/inspektor-gadget/inspektor-gadget	0.28.0	0.53.1	LOW	Inspektor Gadget: Unprivileged container can crash USDT note parser via crafted ELF (no shipped gadget affected)
@@ -3796,6 +3830,7 @@ CVE-2026-54754	Go	github.com/klever-io/klever-go	0	1.7.19	CRITICAL	Klever: Marke
 CVE-2026-54755	Go	github.com/klever-io/klever-go	0	1.7.19	CRITICAL	Klever: Integer overflow in split-royalty validation enables unbounded minting of KLV (native token)
 CVE-2026-55763	Go	github.com/klever-io/klever-go	0	1.7.19-rc4	HIGH	klever-go: Percentage-transfer royalty skips the source debit at exactly-100% splits
 CVE-2026-55764	Go	github.com/klever-io/klever-go	0	1.7.19	HIGH	klever-go: SFT add-quantity `int64` overflow bypasses a finite per-nonce MaxSupply
+CVE-2026-58262	Go	github.com/klever-io/klever-go	0	1.7.20	HIGH	Klever Go counts bitmap padding bits toward BLS quorum, allowing blocks with insufficient signatures
 CVE-2026-82405	Go	github.com/klever-io/klever-go	0	1.7.20	HIGH	Klever-Go Account takeover: `kleverUpdateAccountPermission` authorizes on attacker-controlled `RecipientAddr` instead o…
 CVE-2026-82406	Go	github.com/klever-io/klever-go	0	1.7.20	HIGH	Klever-Go: Zombie-order theft: `Buy` missing `IsClaimed` guard in native marketplace
 CVE-2026-82407	Go	github.com/klever-io/klever-go	0	1.7.20	HIGH	Klever-Go: Validator registration accepts an unvalidated BLS public key → consensus liveness DoS
@@ -3978,12 +4013,14 @@ CVE-2026-22039	Go	github.com/kyverno/kyverno	1.16.0-rc.1	1.16.3	CRITICAL	Kyverno
 CVE-2026-23881	Go	github.com/kyverno/kyverno	0	1.15.3	HIGH	Kyverno Denial of Service via Context Variable Amplification in Policy Engine
 CVE-2026-23881	Go	github.com/kyverno/kyverno	1.16.0-rc.1	1.16.3	HIGH	Kyverno Denial of Service via Context Variable Amplification in Policy Engine
 CVE-2026-40868	Go	github.com/kyverno/kyverno	0	1.17.0	HIGH	kyverno apicall servicecall implicit bearer token injection leaks kyverno serviceaccount token
+CVE-2026-41068	Go	github.com/kyverno/kyverno	0	1.17.2	MEDIUM	Kyverno: Cross-Namespace Read Bypasses RBAC Isolation (CVE-2026-22039 Incomplete Fix) in github.com/kyverno/kyverno
 CVE-2026-41323	Go	github.com/kyverno/kyverno	0	1.17.0	HIGH	Kyverno: ServiceAccount token leaked to external servers via apiCall service URL
 CVE-2026-41485	Go	github.com/kyverno/kyverno	1.13.0	1.16.4	HIGH	Kyverno Controller Denial of Service via forEach Mutation Panic
 CVE-2026-41485	Go	github.com/kyverno/kyverno	1.17.0-rc.1	1.17.2	HIGH	Kyverno Controller Denial of Service via forEach Mutation Panic
 CVE-2026-4789	Go	github.com/kyverno/kyverno	1.16.0	1.17.0	HIGH	Kyverno has SSRF via CEL http.Get/http.Post in NamespacedValidatingPolicy allows cross-namespace data access
 CVE-2026-54523	Go	github.com/kyverno/kyverno	1.18.0	1.18.2	CRITICAL	Kyverno's NamespacedGeneratingPolicy generator.apply() namespace argument unvalidated -- background controller creates…
 CVE-2026-84195	Go	github.com/kyverno/kyverno	0	1.17.0	HIGH	Kyverno apiCall automatically forwards ServiceAccount token to external endpoints (credential leak)
+CVE-2026-84196	Go	github.com/kyverno/kyverno	0	1.18.0	MEDIUM	Kyverno has unrestricted outbound requests in Kyverno apiCall enabling SSRF in github.com/kyverno/kyverno
 CVE-2026-84199	Go	github.com/kyverno/kyverno	0	1.16.2	HIGH	Kyverno APICall SSRF Vulnerability Leading to Multi-Tenant Isolation Breach
 CVE-2026-84200	Go	github.com/kyverno/kyverno	1.9.0	1.13.0	CRITICAL	Bypassing Kyverno Policies via Double Policy Exceptions
 CVE-2026-44245	Go	github.com/kyverno/policy-reporter-ui	0	2.5.2	MEDIUM	Kyverno policy-reporter-ui has XSS via Stored Property Values in PropertyCard Component
@@ -4000,7 +4037,9 @@ CVE-2026-118262	Go	github.com/labstack/echo/v4	4.15.0	4.16.1	HIGH	Echo: WebSocke
 CVE-2026-118264	Go	github.com/labstack/echo/v4	4.0.0	4.16.1	CRITICAL	Echo: Rejected WebSocket upgrades can bypass Echo route-level access controls
 CVE-2026-118266	Go	github.com/labstack/echo/v4	0	4.16.0	MEDIUM	Echo has CSRF Protection Bypass via MethodOverride Rewriting POST to Safe Method
 CVE-2026-118650	Go	github.com/labstack/echo/v4	0	4.16.0	HIGH	Echo's middleware.Static: `%2F`-encoded path bypasses route/group middleware guarding a statically-served path
+CVE-2026-118651	Go	github.com/labstack/echo/v4	4.0.0	4.16.3	MEDIUM	Reverse Proxy Forwards Attacker-Supplied X-Real-IP to Upstream by Default in github.com/labstack/echo
 CVE-2026-118652	Go	github.com/labstack/echo/v4	0	4.16.0	MEDIUM	Echo vulnerable to Reflected Cross-Site Scripting (XSS) via unsanitized JSONP callback in Context.JSONP / Context.JSONP…
+CVE-2026-118653	Go	github.com/labstack/echo/v4	4.0.0	4.16.3	MEDIUM	Rate Limiter Bypass via Spoofed X-Forwarded-For Header in Default Configuration in github.com/labstack/echo
 CVE-2026-118654	Go	github.com/labstack/echo/v4	0	4.16.0	MEDIUM	Echo static file middleware route protection bypass via encoded dot-dot traversal
 CVE-2026-118655	Go	github.com/labstack/echo/v4	0	4.15.3	MEDIUM	Echo has a Static Middleware Double-Unescape Path Traversal
 CVE-2026-118656	Go	github.com/labstack/echo/v4	0	4.16.0	MEDIUM	Echo has Open Redirect via Control-Character Prefix Defeating sanitizeURI
@@ -4158,6 +4197,7 @@ CVE-2026-116679	Go	github.com/m1k1o/neko/server	0.0.0-20250401220545-fe94c999c6a
 CVE-2026-39386	Go	github.com/m1k1o/neko/server	0.0.0-20250322225643-212bf8a60756	0.0.0-20260406184107-c54bcf1ee211	HIGH	Neko has a Self-service Privilege Escalation for Authenticated Users
 CVE-2026-39386	Go	github.com/m1k1o/neko/server	0.0.0-20250326225119-51bbad7650d3	0.0.0-20260406184107-c54bcf1ee211	MEDIUM	Neko has a Self-service Privilege Escalation for Authenticated Users in github.com/m1k1o/neko/server
 CVE-2026-39386	Go	github.com/m1k1o/neko/server	3.0.0	3.0.11	HIGH	Neko has a Self-service Privilege Escalation for Authenticated Users
+GO-2026-6911	Go	github.com/mark3labs/mcp-go	0	1.5.1-0.20261109144041-2f5b9637ea84	MEDIUM	SSRF and credential leak via unvalidated redirects and SSE endpoint origin in github.com/mark3labs/mcp-go
 CVE-2019-14243	Go	github.com/mastercactapus/proxyprotocol	0	0.0.2	HIGH	mastercactapus proxyprotocol vulnerable to denial of service
 CVE-2022-36009	Go	github.com/matrix-org/dendrite	0	0.9.3	MEDIUM	gomatrixserverlib and Dendrite vulnerable to incorrect parsing of the event default power level in event auth
 CVE-2022-39200	Go	github.com/matrix-org/dendrite	0	0.9.8	HIGH	Dendrite signature checks not applied to some retrieved missing events
@@ -6019,6 +6059,9 @@ CVE-2019-10743	Go	github.com/mholt/archiver	3.0.0	3.3.2	MEDIUM	Path Traversal in
 CVE-2018-21246	Go	github.com/mholt/caddy	0	0.10.13	MEDIUM	Authentication bypass in github.com/mholt/caddy
 CVE-2026-55477	Go	github.com/mhsanaei/3x-ui/v3	0	3.3.1	HIGH	3X-UI Vulnerable to Authenticated Arbitrary File Write via Database Import and Xray Log Path Manipulation
 CVE-2021-29272	Go	github.com/microcosm-cc/bluemonday	0	1.0.5	MEDIUM	Cross-site scripting in bluemonday
+CVE-2021-29272	Go	github.com/microcosm-cc/bluemonday	0	0.0.0-20171222150656-5793ebcff14d	MEDIUM	Cross-site scripting due to incorrect sanitization in github.com/microcosm-cc/bluemonday
+CVE-2021-29272	Go	github.com/microcosm-cc/bluemonday	0.0.0-20190711225452-876b4780bed1	0.0.0-20210327103112-524f142fe46e	MEDIUM	Cross-site scripting due to incorrect sanitization in github.com/microcosm-cc/bluemonday
+CVE-2021-29272	Go	github.com/microcosm-cc/bluemonday	1.0.3-0.20190711225452-876b4780bed1	1.0.5	MEDIUM	Cross-site scripting due to incorrect sanitization in github.com/microcosm-cc/bluemonday
 CVE-2021-42576	Go	github.com/microcosm-cc/bluemonday	0	1.0.16	HIGH	Policies not properly enforced in bluemonday
 CVE-2024-1394	Go	github.com/microsoft/go-crypto-openssl	0	0.2.9	MEDIUM	Memory leak in github.com/golang-fips/openssl/v2 and github.com/microsoft/go-crypto-openssl
 CVE-2024-1394	Go	github.com/microsoft/go-crypto-openssl/openssl	0	0.2.9	HIGH	Memory leaks in code encrypting and verifying RSA payloads
@@ -6031,6 +6074,7 @@ CVE-2017-15133	Go	github.com/miekg/dns	0	1.0.4-0.20180125103619-43913f2f4fbd	MED
 CVE-2018-17419	Go	github.com/miekg/dns	0	1.0.10	HIGH	miekg/dns parsing error leads to nil pointer dereference and DoS
 CVE-2019-19794	Go	github.com/miekg/dns	0	1.1.25	MEDIUM	miekg/dns insecurely generates random numbers
 CVE-2019-19794	Go	github.com/miekg/dns	0	1.1.25-0.20191211073109-8ebf2e419df7	MEDIUM	Insecure generation of random numbers in github.com/miekg/dns
+GO-2026-6978	Go	github.com/mikehelmick/go-bananas	0	1.0.2	MEDIUM	CSRF protection bypass via _method override in github.com/mikehelmick/go-bananas
 CVE-2025-64513	Go	github.com/milvus-io/milvus	0	0.10.3-0.20251107071934-6102f001a971	CRITICAL	Milvus Proxy has a Critical Authentication Bypass Vulnerability
 CVE-2025-64513	Go	github.com/milvus-io/milvus	0.10.4	2.4.24	CRITICAL	Milvus Proxy has a Critical Authentication Bypass Vulnerability
 CVE-2025-64513	Go	github.com/milvus-io/milvus	2.5.0	2.5.21	CRITICAL	Milvus Proxy has a Critical Authentication Bypass Vulnerability
@@ -6496,6 +6540,7 @@ CVE-2023-0229	Go	github.com/openshift/apiserver-library-go	0	0.0.0-2023011909371
 CVE-2023-1260	Go	github.com/openshift/apiserver-library-go	0	0.0.0-20230621	HIGH	kube-apiserver authentication bypass vulnerability
 CVE-2021-3684	Go	github.com/openshift/assisted-installer	0	1.0.25.1	MEDIUM	OpenShift Assisted Installer leaks image pull secrets as plaintext in installation logs
 CVE-2026-10609	Go	github.com/openshift/cluster-logging-operator	0	0.0.0-20260804174055-1864c2a9851d	MEDIUM	OpenShift Cluster Logging Operator missing authorization flaw
+CVE-2026-120472	Go	github.com/openshift/hive	0	1.1.17-0.20261120183521-b2be2f46a66d	MEDIUM	Cross-namespace ClusterClaim assignment bypass in github.com/openshift/hive
 CVE-2024-25131	Go	github.com/openshift/must-gather	0	0.0.0-20240604173837-d1557bc283dd	HIGH	OpenShift Must Gather Operator Improper Input Validation vulnerability
 CVE-2024-45496	Go	github.com/openshift/openshift-controller-manager	0	0.0.0-alpha.0.0.20240911	MEDIUM	OpenShift Controller Manager Improper Privilege Management
 CVE-2015-3207	Go	github.com/openshift/origin	0	1.0.0	MEDIUM	Insecure cookies in Openshift Origin
@@ -6759,6 +6804,7 @@ CVE-2026-76803	Go	github.com/projectdiscovery/nuclei/v3	3.0.0	3.10.0	MEDIUM	Nucl
 CVE-2026-76804	Go	github.com/projectdiscovery/nuclei/v3	3.0.0	3.10.0	MEDIUM	Nuclei: Local File Read via Workflow File-Protocol Gate Bypass
 CVE-2026-76805	Go	github.com/projectdiscovery/nuclei/v3	3.0.0	3.10.0	MEDIUM	Nuclei: Environment Variable Disclosure via Response-Derived Data in DAST/Fuzz Mode
 CVE-2026-76819	Go	github.com/projectdiscovery/nuclei/v3	3.0.0	3.10.0	HIGH	Nuclei: Arbitrary Code Execution via Goja JavaScript Engine Vulnerability
+GO-2026-6991	Go	github.com/projectsveltos/addon-controller	0.21.0	1.16.1	MEDIUM	Profile namespace restriction bypass in github.com/projectsveltos/addon-controller
 CVE-2023-40577	Go	github.com/prometheus/alertmanager	0	0.25.1	MEDIUM	Alertmanager UI is vulnerable to stored XSS via the /api/v1/alerts endpoint
 CVE-2022-21698	Go	github.com/prometheus/client_golang	0	1.11.1	HIGH	Uncontrolled Resource Consumption in promhttp
 CVE-2022-46146	Go	github.com/prometheus/exporter-toolkit	0	0.7.2	MEDIUM	Prometheus Exporter-Toolkit is vulnerable to authentication bypass
@@ -7140,6 +7186,7 @@ CVE-2022-4643	Go	github.com/sajari/docconv	0	1.2.1	CRITICAL	docconv OS Command I
 CVE-2022-4741	Go	github.com/sajari/docconv	0	1.2.1	MEDIUM	docconv vulnerable to Memory Allocation with Excessive Size Value
 CVE-2025-7453	Go	github.com/saltbo/zpan	0	1.6.6	LOW	ZPan Uses Hard-Coded Password
 CVE-2023-50422	Go	github.com/sap/cloud-security-client-go	0	0.17.0	CRITICAL	Improper Privilege Management in github.com/sap/cloud-security-client-go
+GO-2026-6984	Go	github.com/saracen/fastzip	0	0.2.1	MEDIUM	Extractor writes outside chroot through existing symbolic link in github.com/saracen/fastzip
 CVE-2020-7667	Go	github.com/sassoftware/go-rpmutils	0	0.1.0	HIGH	github.com/sassoftware/go-rpmutils Arbitrary File Write via Archive Extraction (Zip Slip)
 CVE-2021-3538	Go	github.com/satori/go.uuid	1.2.1-0.20180103161547-0ef6afb2f6cd	1.2.1-0.20180404165556-75cca531ea76	CRITICAL	go.uuid has Predictable UUID Identifiers
 CVE-2023-43616	Go	github.com/schollz/croc	0	9.6.16	MEDIUM	Sender can cause a receiver to overwrite files during ZIP extraction in Croc
@@ -7472,6 +7519,7 @@ CVE-2026-40938	Go	github.com/tektoncd/pipeline	1.4.0	1.6.2	HIGH	Tekton Pipeline:
 CVE-2026-40938	Go	github.com/tektoncd/pipeline	1.7.0	1.9.3	HIGH	Tekton Pipeline: Git Resolver Unsanitized Revision Parameter Enables git Argument Injection Leading to RCE
 CVE-2026-102340	Go	github.com/telepresenceio/telepresence	0	2.31.0	HIGH	Telepresence: Traffic Manager gRPC has no auth — any pod claims arbitrary namespace and intercepts services, receiving…
 CVE-2026-102339	Go	github.com/telepresenceio/telepresence/v2	0	2.31.0	HIGH	Telepresence: Tunnel endpoint accepts caller-supplied session ID with no ownership proof — active client sessions hijac…
+CVE-2026-102340	Go	github.com/telepresenceio/telepresence/v2	0	2.31.0	MEDIUM	Telepresence: Traffic Manager gRPC has no auth — any pod claims arbitrary namespace and intercepts services, receiving…
 CVE-2024-2689	Go	github.com/temporalio/temporal	0	1.20.5	MEDIUM	Temporal Server Denial of Service
 CVE-2024-2689	Go	github.com/temporalio/temporal	1.21.0	1.21.6	MEDIUM	Temporal Server Denial of Service
 CVE-2024-2689	Go	github.com/temporalio/temporal	1.22.0-rc1	1.22.7	MEDIUM	Temporal Server Denial of Service
@@ -7649,17 +7697,22 @@ CVE-2026-32695	Go	github.com/traefik/traefik/v3	0	3.6.11	MEDIUM	Traefik has Knat
 CVE-2026-32695	Go	github.com/traefik/traefik/v3	3.7.0-ea.1	3.7.0-ea.2	MEDIUM	Traefik has Knative Ingress Rule Injection that Allows Host Restriction Bypass
 CVE-2026-33433	Go	github.com/traefik/traefik/v3	3.0.0-beta1	3.6.12	MEDIUM	Traefik Vulnerable to BasicAuth/DigestAuth Identity Spoofing via Non-Canonical headerField
 CVE-2026-33433	Go	github.com/traefik/traefik/v3	3.7.0-ea.1	3.7.0-ea.3	MEDIUM	Traefik Vulnerable to BasicAuth/DigestAuth Identity Spoofing via Non-Canonical headerField
+CVE-2026-35051	Go	github.com/traefik/traefik/v3	0	3.6.14	MEDIUM	Traefik's ForwardAuth trustForwardHeader=false allows spoofed X-Forwarded-Prefix to bypass authentication in github.com…
 CVE-2026-35051	Go	github.com/traefik/traefik/v3	3.0.0-beta1	3.6.14	HIGH	Traefik's ForwardAuth trustForwardHeader=false allows spoofed X-Forwarded-Prefix to bypass authentication
 CVE-2026-35051	Go	github.com/traefik/traefik/v3	3.7.0-ea.1	3.7.0-rc.2	HIGH	Traefik's ForwardAuth trustForwardHeader=false allows spoofed X-Forwarded-Prefix to bypass authentication
+CVE-2026-39858	Go	github.com/traefik/traefik/v3	0	3.6.14	MEDIUM	Traefik: Pre-authentication decision bypass due to forwarded alias spoofing in github.com/traefik/traefik
 CVE-2026-39858	Go	github.com/traefik/traefik/v3	3.0.0-beta1	3.6.14	HIGH	Traefik: Pre-authentication decision bypass due to forwarded alias spoofing
 CVE-2026-39858	Go	github.com/traefik/traefik/v3	3.7.0-ea.1	3.7.0-rc.2	HIGH	Traefik: Pre-authentication decision bypass due to forwarded alias spoofing
+CVE-2026-40912	Go	github.com/traefik/traefik/v3	0	3.6.14	MEDIUM	Traefik has an StripPrefixRegex Middleware Authorization Bypass via Path/RawPath Desync in github.com/traefik/traefik
 CVE-2026-40912	Go	github.com/traefik/traefik/v3	3.0.0-beta1	3.6.14	HIGH	Traefik has an StripPrefixRegex Middleware Authorization Bypass via Path/RawPath Desync
 CVE-2026-40912	Go	github.com/traefik/traefik/v3	3.7.0-ea.1	3.7.0-rc.2	HIGH	Traefik has an StripPrefixRegex Middleware Authorization Bypass via Path/RawPath Desync
+CVE-2026-41174	Go	github.com/traefik/traefik/v3	0	3.6.14	MEDIUM	Traefik Kubernetes CRD allows unauthorized cross-namespace middleware binding in github.com/traefik/traefik
 CVE-2026-41174	Go	github.com/traefik/traefik/v3	3.0.0-beta1	3.6.14	MEDIUM	Traefik Kubernetes CRD allows unauthorized cross-namespace middleware binding
 CVE-2026-41174	Go	github.com/traefik/traefik/v3	3.7.0-ea.1	3.7.0-rc.2	MEDIUM	Traefik Kubernetes CRD allows unauthorized cross-namespace middleware binding
 CVE-2026-41181	Go	github.com/traefik/traefik/v3	0	3.6.15	MEDIUM	Traefik's errors middleware forwards Authorization and Cookie headers to separate error page service
 CVE-2026-41181	Go	github.com/traefik/traefik/v3	3.7.0-rc.0	3.7.0-rc.3	MEDIUM	Traefik's errors middleware forwards Authorization and Cookie headers to separate error page service
 CVE-2026-41181	Go	github.com/traefik/traefik/v3	3.7.0-rc.1	3.7.0-rc.3	MEDIUM	Authorization and Cookie headers forwarded to error page service in github.com/traefik/traefik
+CVE-2026-41263	Go	github.com/traefik/traefik/v3	0	3.6.14	MEDIUM	Traefik: A timing side-channel vulnerability allows for valid username enumeration via BasicAuth middleware in github.c…
 CVE-2026-41263	Go	github.com/traefik/traefik/v3	3.0.0-beta1	3.6.14	MEDIUM	Traefik: A timing side-channel vulnerability allows for valid username enumeration via BasicAuth middleware
 CVE-2026-41263	Go	github.com/traefik/traefik/v3	3.7.0-ea.1	3.7.0-rc.2	MEDIUM	Traefik: A timing side-channel vulnerability allows for valid username enumeration via BasicAuth middleware
 CVE-2026-44774	Go	github.com/traefik/traefik/v3	0	3.6.17	MEDIUM	Traefik: Gateway API TraefikService backend accepts rest@internal, allowing unauthorized exposure of the REST provider…
@@ -7668,7 +7721,6 @@ CVE-2026-48020	Go	github.com/traefik/traefik/v3	0	3.6.19	HIGH	Traefik has a Stri
 CVE-2026-48020	Go	github.com/traefik/traefik/v3	3.7.0-ea.1	3.7.3	HIGH	Traefik has a StripPrefix Route-Level Auth Bypass via Path Normalization
 CVE-2026-48491	Go	github.com/traefik/traefik/v3	3.7.0	3.7.3	HIGH	Traefik: SNICheck ignores wildcard TLSOptions mappings, allowing domain-fronted mTLS bypass
 CVE-2026-53622	Go	github.com/traefik/traefik/v3	0	3.6.18	HIGH	Traefik: HTTP/3 mTLS bypass via exact SNI TLSOptions lookup for wildcard and mixed-case hosts
-CVE-2026-53622	Go	github.com/traefik/traefik/v3	0	3.7.3	MEDIUM	Traefik: HTTP/3 mTLS bypass via exact SNI TLSOptions lookup for wildcard and mixed-case hosts in github.com/traefik/tra…
 CVE-2026-53622	Go	github.com/traefik/traefik/v3	3.7.0	3.7.3	HIGH	Traefik: HTTP/3 mTLS bypass via exact SNI TLSOptions lookup for wildcard and mixed-case hosts
 CVE-2026-54761	Go	github.com/traefik/traefik/v3	0	3.6.21	MEDIUM	Traefik: Kubernetes Gateway crossProviderNamespaces bypass allows HTTPRoute outside the allowlist to expose internal Tr…
 CVE-2026-54761	Go	github.com/traefik/traefik/v3	3.7.0-ea.1	3.7.5	MEDIUM	Traefik: Kubernetes Gateway crossProviderNamespaces bypass allows HTTPRoute outside the allowlist to expose internal Tr…
@@ -7756,6 +7808,7 @@ CVE-2021-29482	Go	github.com/ulikunitz/xz	0	0.5.8	HIGH	github.com/ulikunitz/xz f
 CVE-2025-58058	Go	github.com/ulikunitz/xz	0	0.5.15	MEDIUM	github.com/ulikunitz/xz leaks memory when decoding a corrupted multiple LZMA archives
 CVE-2026-119345	Go	github.com/ultravioletrs/cocos	0	0.9.0	HIGH	Cocos AI Intra-handshake attested TLS implementation is vulnerable to TOCTOU Attacks
 CVE-2026-48788	Go	github.com/umputun/remark42	1.6.0	1.16.0	HIGH	Remark42: Cross-Site Scripting (XSS) on /api/v1/img via content-type spoofing
+CVE-2026-77463	Go	github.com/umputun/remark42/backend	0	1.16.2	MEDIUM	Remark42: Rate limit bypass via unconditional trust of X-Forwarded-For/X-Real-IP headers in direct-internet deployment…
 CVE-2026-77463	Go	github.com/umputun/remark42/backend	1.0.0	1.16.2	MEDIUM	Remark42: Rate limit bypass via unconditional trust of X-Forwarded-For/X-Real-IP headers in direct-internet deployment
 CVE-2020-7664	Go	github.com/unknwon/cae	0	1.0.1	HIGH	Path Traversal in github.com/unknwon/cae/zip
 CVE-2020-7668	Go	github.com/unknwon/cae	0	1.0.1	HIGH	github.com/unknwon/cae Path Traversal vulnerability
@@ -7903,6 +7956,7 @@ CVE-2026-107225	Go	github.com/xuri/excelize/v2	2.8.0	2.11.1-0.20260731010303-ae2
 CVE-2026-54063	Go	github.com/xuri/excelize/v2	0	2.11.0	HIGH	Excelize: Unbounded Row Index Allocation in Worksheet Parser (checkSheet OOM/Panic DoS)
 CVE-2026-59161	Go	github.com/xuri/excelize/v2	0	2.11.0	HIGH	Excelize: Streaming GetRows row-bound bypass causes attacker-controlled allocation
 CVE-2026-59162	Go	github.com/xuri/excelize/v2	0	2.11.0	MEDIUM	Excelize: Negative shared-string index causes panic in GetCellValue and GetRows
+CVE-2026-59162	Go	github.com/xuri/excelize/v2	0	2.11.1-0.20260728235842-f98df08a8f6a	MEDIUM	Panic via negative shared-string index in github.com/xuri/excelize
 CVE-2025-65754	Go	github.com/xyproto/algernon	0	1.17.5	MEDIUM	Algernon Cross-Site Scripting vulnerability
 CVE-2026-45721	Go	github.com/xyproto/algernon	0	1.17.7	CRITICAL	Algernon: handler.lua discovery walks parent directories above the server root
 CVE-2026-45728	Go	github.com/xyproto/algernon	0	1.17.7	HIGH	Algernon: Single-file mode unconditionally enables debug mode
@@ -8175,6 +8229,8 @@ CVE-2026-33413	Go	go.etcd.io/etcd/v3	3.5.0-alpha.0	3.5.28	HIGH	etcd: Authorizati
 CVE-2026-33413	Go	go.etcd.io/etcd/v3	3.6.0-alpha.0	3.6.9	HIGH	etcd: Authorization bypasses in multiple APIs
 CVE-2026-44283	Go	go.etcd.io/etcd/v3	3.5.0	3.5.30	LOW	etcd RBAC bypass allows unauthorized data access via PrevKv/lease attachment in nested transaction Put requests
 CVE-2026-44283	Go	go.etcd.io/etcd/v3	3.6.0	3.6.11	LOW	etcd RBAC bypass allows unauthorized data access via PrevKv/lease attachment in nested transaction Put requests
+CVE-2026-59818	Go	go.etcd.io/etcd/v3	0	3.5.32	MEDIUM	etcd: CRL enforcement bypass on gRPC listener when `--listen-client-http-urls` is configured
+CVE-2026-59818	Go	go.etcd.io/etcd/v3	3.6.0-alpha.0	3.6.13	MEDIUM	etcd: CRL enforcement bypass on gRPC listener when `--listen-client-http-urls` is configured
 CVE-2026-73499	Go	go.etcd.io/etcd/v3	0	3.5.33	HIGH	etcd: Watch API authorization bypass via open-ended range requests
 CVE-2026-73499	Go	go.etcd.io/etcd/v3	3.6.0	3.6.14	HIGH	etcd: Watch API authorization bypass via open-ended range requests
 CVE-2026-73499	Go	go.etcd.io/etcd/v3	3.7.0-alpha.0	3.7.1	HIGH	etcd: Watch API authorization bypass via open-ended range requests
@@ -8218,6 +8274,7 @@ CVE-2026-45683	Go	go.opentelemetry.io/obi	0	0.9.0	LOW	OpenTelemetry eBPF Instrum
 CVE-2026-45684	Go	go.opentelemetry.io/obi	0.7.0	0.9.0	MEDIUM	OpenTelemetry eBPF Instrumentation: Log enricher writev path can overread and overwrite user buffers
 CVE-2026-45685	Go	go.opentelemetry.io/obi	0	0.9.0	HIGH	OpenTelemetry eBPF Instrumentation: MongoDB parser panics on malformed wire messages
 CVE-2026-45686	Go	go.opentelemetry.io/obi	0.7.0	0.9.0	HIGH	OpenTelemetry eBPF Instrumentation: Memcached payload length overflow can crash OBI
+CVE-2026-128086	Go	go.opentelemetry.io/otel	1.0.0-RC1	1.47.0	MEDIUM	Memory allocation amplification in W3C baggage parsing in go.opentelemetry.io/otel
 CVE-2026-29181	Go	go.opentelemetry.io/otel	1.36.0	1.41.0	HIGH	OpenTelemetry-Go: multi-value `baggage` header extraction causes excessive allocations (remote dos amplification)
 CVE-2026-41178	Go	go.opentelemetry.io/otel	1.41.0	1.42.0	MEDIUM	Opentelemetry-go's baggage parsing no longer caps raw header length in go.opentelemetry.io/otel
 CVE-2026-41178	Go	go.opentelemetry.io/otel	1.43.0	1.44.0	MEDIUM	Opentelemetry-go's baggage parsing no longer caps raw header length in go.opentelemetry.io/otel
@@ -8397,6 +8454,7 @@ CVE-2026-39834	Go	golang.org/x/crypto	0	0.52.0	CRITICAL	golang.org/x/crypto vuln
 CVE-2026-39835	Go	golang.org/x/crypto	0	0.52.0	MEDIUM	golang.org/x/crypto is vulnerable to invoking server panic during CheckHostKey/Authenticate flow
 CVE-2026-42508	Go	golang.org/x/crypto	0	0.52.0	CRITICAL	golang.org/x/crypto vulnerable to auth bypass via unenforced @revoked status
 CVE-2026-46595	Go	golang.org/x/crypto	0	0.52.0	CRITICAL	golang.org/x/crypto: Invoking VerifiedPublicKeyCallback permissions skip enforcement
+CVE-2026-46595	Go	golang.org/x/crypto	0.43.0	0.52.0	MEDIUM	Invoking VerifiedPublicKeyCallback permissions skip enforcement in golang.org/x/crypto/ssh
 CVE-2026-46597	Go	golang.org/x/crypto	0	0.52.0	HIGH	golang.org/x/crypto: Invoking byte arithmetic causes underflow and panic
 CVE-2026-46598	Go	golang.org/x/crypto	0	0.52.0	MEDIUM	golang.org/x/crypto: Invoking pathological inputs can lead to client panic
 CVE-2026-56854	Go	golang.org/x/crypto	0	0.55.0	MEDIUM	Source-address critical option not enforced for non-public-key auth callbacks in golang.org/x/crypto/ssh
@@ -8446,7 +8504,7 @@ CVE-2026-25681	Go	golang.org/x/net	0	0.55.0	MEDIUM	Invoking incorrect handling o
 CVE-2026-27136	Go	golang.org/x/net	0	0.55.0	MEDIUM	Invoking duplicate attributes can cause XSS in golang.org/x/net/html
 CVE-2026-27141	Go	golang.org/x/net	0.50.0	0.51.0	MEDIUM	Sending certain HTTP/2 frames can cause a server to panic in golang.org/x/net
 CVE-2026-33814	Go	golang.org/x/net	0	0.53.0	MEDIUM	Infinite loop in HTTP/2 transport when given bad SETTINGS_MAX_FRAME_SIZE in net/http/internal/http2 in golang.org/x/net
-CVE-2026-39821	Go	golang.org/x/net	0	0.55.0	MEDIUM	Invoking failure to reject ASCII-only Punycode-encoded labels in golang.org/x/net/idna
+CVE-2026-39821	Go	golang.org/x/net	0	0.57.0	MEDIUM	Invoking failure to reject ASCII-only Punycode-encoded labels in golang.org/x/net/idna
 CVE-2026-42502	Go	golang.org/x/net	0	0.55.0	MEDIUM	Invoking incorrect handling of HTML elements in foreign content in golang.org/x/net/html
 CVE-2026-42506	Go	golang.org/x/net	0	0.55.0	MEDIUM	Invoking incorrect handling of namespaced elements in foreign content in golang.org/x/net/html
 CVE-2026-46600	Go	golang.org/x/net	0	0.56.0	MEDIUM	Parsing an invalid SVCB or HTTPS RR can panic in golang.org/x/net/dns/dnsmessage
@@ -8751,6 +8809,7 @@ CVE-2019-11245	Go	k8s.io/kubernetes/cmd/kubelet	1.14.0	1.14.3	MEDIUM	Kubelet Inc
 CVE-2020-8557	Go	k8s.io/kubernetes/pkg/kubelet	1.1.0	1.16.13	MEDIUM	Denial of service in Kubernetes
 CVE-2020-8557	Go	k8s.io/kubernetes/pkg/kubelet	1.17.0	1.17.9	MEDIUM	Denial of service in Kubernetes
 CVE-2020-8557	Go	k8s.io/kubernetes/pkg/kubelet	1.18.0	1.18.6	MEDIUM	Denial of service in Kubernetes
+CVE-2018-1002103	Go	k8s.io/minikube	0.3.0	0.30.0	MEDIUM	Minikube RCE via DNS Rebinding in k8s.io/minikube
 CVE-2023-3955	Go	k8s.io/mount-utils	0	0.24.17	MEDIUM	Insufficient input sanitization on Windows nodes leads to privilege escalation in k8s.io/kubernetes and k8s.io/mount-ut…
 CVE-2023-3955	Go	k8s.io/mount-utils	0.25.0	0.25.13	MEDIUM	Insufficient input sanitization on Windows nodes leads to privilege escalation in k8s.io/kubernetes and k8s.io/mount-ut…
 CVE-2023-3955	Go	k8s.io/mount-utils	0.26.0	0.26.8	MEDIUM	Insufficient input sanitization on Windows nodes leads to privilege escalation in k8s.io/kubernetes and k8s.io/mount-ut…
@@ -9239,6 +9298,7 @@ CVE-2025-61731	Go	toolchain	0	1.24.12	MEDIUM	Arbitrary file write using cgo pkg-
 CVE-2025-61731	Go	toolchain	1.25.0	1.25.6	MEDIUM	Arbitrary file write using cgo pkg-config directive in cmd/go
 CVE-2025-61732	Go	toolchain	0	1.24.13	MEDIUM	Potential code smuggling via doc comments in cmd/cgo
 CVE-2025-61732	Go	toolchain	1.25.0-0	1.25.7	MEDIUM	Potential code smuggling via doc comments in cmd/cgo
+CVE-2025-68119	Go	toolchain	0	1.24.13	MEDIUM	Unexpected code execution when invoking toolchain in cmd/go
 CVE-2025-68119	Go	toolchain	1.25.0	1.25.6	MEDIUM	Unexpected code execution when invoking toolchain in cmd/go
 CVE-2026-27140	Go	toolchain	0	1.25.9	MEDIUM	Code execution vulnerability in SWIG code generation in cmd/go
 CVE-2026-27140	Go	toolchain	1.26.0-0	1.26.2	MEDIUM	Code execution vulnerability in SWIG code generation in cmd/go
@@ -9344,8 +9404,11 @@ CVE-2025-48043	Hex	ash	0.1.1	3.6.2	MEDIUM	Bypass and runtime policies that can n
 CVE-2025-48044	Hex	ash	3.6.3	3.7.1	MEDIUM	Authorization bypass when bypass policy condition evaluates to true
 CVE-2026-101028	Hex	ash	2.6.0	3.34.6	MEDIUM	Ash.count, Ash.exists and Ash.aggregate skip related resources' read policies in filters and sorts
 CVE-2026-114214	Hex	ash	3.24.0	3.37.1	MEDIUM	Loading a through relationship with a limit of 1 in Ash ignores the through path and returns unrelated destination reco…
+CVE-2026-120299	Hex	ash	3.24.0	3.38.1	MEDIUM	Ash.Type.Keyword casts client input as trusted stored data, bypassing the input validation of its field types
+CVE-2026-124283	Hex	ash	3.31.3	3.38.0	MEDIUM	Code execution and SQL injection via struct-wrapped values in a forged keyset pagination cursor in Ash
 CVE-2026-34593	Hex	ash	0	3.22.0	HIGH	Ash.Type.Module.cast_input/2 atom exhaustion via unchecked Module.concat allows BEAM VM crash
-CVE-2026-55736	Hex	ash	3.0.0	3.29.3	MEDIUM	Private action arguments can be set by user input in Ash
+CVE-2026-55736	Hex	ash	3.0.0	3.29.3	MEDIUM	Ash: Private action arguments can be set by user input via string-keyed params and atomic changesets
+CVE-2026-55736	Hex	ash	3.0.0-rc.0	3.29.3	MEDIUM	Private action arguments can be set by user input in Ash
 CVE-2026-67579	Hex	ash	1.17.0	3.31.3	MEDIUM	Filter expression injection via forged keyset pagination cursor in Ash
 CVE-2026-69659	Hex	ash	1.17.0	3.31.1	MEDIUM	Memory exhaustion via unbounded deserialization of keyset pagination cursors in Ash.Page.Keyset
 CVE-2026-70395	Hex	ash	1.52.0-rc.11	3.31.1	MEDIUM	Predicate injection in manage_relationship belongs_to lookup discloses secret lookup keys in Ash
@@ -9532,6 +9595,7 @@ CVE-2026-43970	Hex	cowlib	0.1.0	2.16.1	MEDIUM	Decompression Bomb in cow_spdy:inf
 CVE-2026-43971	Hex	cowlib	2.9.0	2.20.0	MEDIUM	Link Header Directive Smuggling via Unescaped target/rel/Attribute Keys in cow_link:link/1
 CVE-2026-59248	Hex	cowlib	2.0.0-pre.1	2.19.0	MEDIUM	Unbounded HPACK/QPACK prefixed-integer decoding in Cowlib causes memory-exhaustion DoS
 CVE-2026-7790	Hex	cowlib	0.6.0	2.16.1	MEDIUM	Unbounded chunk-size hex digits in cowlib cause quadratic CPU and memory DoS
+CVE-2026-133555	Hex	db_connection	1.1.0	2.10.3	MEDIUM	Code execution via the :log option of forged DBConnection.Stream structs in db_connection
 CVE-2026-32686	Hex	decimal	0.1.0	3.0.0	MEDIUM	Unbounded exponent in decimal enables unauthenticated DoS
 CVE-2026-97853	Hex	decimal	0.1.0	3.1.2	MEDIUM	Unbounded allocation in decimal Decimal.round/3 driven by the places argument enables DoS
 CVE-2026-66353	Hex	doggo	0.1.0	0.14.8	MEDIUM	Doggo vulnerable to cross-site scripting via unescaped date field values
@@ -9543,11 +9607,31 @@ CVE-2011-4320	Hex	ejabberd	3.0.0-alpha-1	3.0.0-alpha-4	MEDIUM	Ejabberd DoS via m
 CVE-2026-32873	Hex	ewe	0.8.0	3.0.5	HIGH	Loop with Unreachable Exit Condition ('Infinite Loop') in ewe
 CVE-2026-32881	Hex	ewe	0.6.0	3.0.5	MEDIUM	Permissive List of Allowed Inputs in ewe
 CVE-2026-34715	Hex	ewe	0	3.0.6	MEDIUM	ewe Has Improper Neutralization of CRLF Sequences in HTTP Headers (HTTP Request/Response Splitting)
+CVE-2026-120720	Hex	ex_aws	2.1.7	2.8.0	MEDIUM	S3 bucket name controls the request host in ex_aws virtual-host requests
+CVE-2026-59697	Hex	ex_aws	2.3.0	2.8.0	MEDIUM	IMDSv2 metadata token request follows HTTP redirects in ex_aws
+CVE-2026-59698	Hex	ex_aws	2.1.7	2.8.0	MEDIUM	ex_aws normalizes .. in S3 object keys client-side, allowing bucket or key-prefix escape
+CVE-2026-62269	Hex	ex_aws	2.1.2	2.8.0	MEDIUM	S3 object key query-string injection and truncation via unencoded reserved characters in ex_aws
+CVE-2026-62270	Hex	ex_aws_dynamo	2.0.0	4.3.0	MEDIUM	Type confusion via structural idempotency guard in ExAws.Dynamo.Encoder.encode/2
+CVE-2026-62271	Hex	ex_aws_kms	2.1.0	2.7.0	MEDIUM	ex_aws_kms defaults RSA key-material wrapping to PKCS#1 v1.5 in get_parameters_for_import/3
+CVE-2026-62272	Hex	ex_aws_lambda	2.0.1	2.2.0	MEDIUM	ex_aws_lambda relative path traversal via unencoded identifiers in ExAws.Lambda request paths
+CVE-2026-131902	Hex	ex_aws_s3	2.0.0	2.6.0	MEDIUM	XML injection via unescaped VersionId in ExAws.S3.delete_multiple_objects/3
+CVE-2026-62273	Hex	ex_aws_s3	2.0.2	2.6.0	MEDIUM	XML injection via unescaped tag keys and values in ex_aws_s3 object and bucket tagging
+CVE-2026-63581	Hex	ex_aws_s3	2.5.9	2.6.0	MEDIUM	ex_aws_s3 XML injection in bucket-configuration builders
+CVE-2026-63582	Hex	ex_aws_s3	2.0.0	2.6.0	MEDIUM	S3 bucket name controls the host of presigned URLs in ex_aws_s3
+CVE-2026-63583	Hex	ex_aws_s3	2.3.0	2.6.0	MEDIUM	XML injection in ExAws.S3.Utils.build_lifecycle_rule/1 in ex_aws_s3
+CVE-2026-63584	Hex	ex_aws_s3	2.0.0	2.6.0	MEDIUM	Copy-source header injection in ExAws.S3.upload_part_copy/8 via unencoded source key
+CVE-2026-63585	Hex	ex_aws_s3	2.0.0	2.6.0	MEDIUM	ExAws.S3 ACL grantee injection via unescaped grant headers in format_grant_header/1
+CVE-2026-65621	Hex	ex_aws_s3	2.0.0	2.6.0	MEDIUM	Unvalidated object metadata in ex_aws_s3 enables HTTP header (CRLF) injection into S3 requests
+CVE-2026-65622	Hex	ex_aws_ses	2.3.0	2.5.0	MEDIUM	ex_aws_ses missing URI-encoding of list_name allows path injection into SES V2 request URLs
 CVE-2026-47074	Hex	ex_aws_sns	2.0.0	2.3.5	MEDIUM	ex_aws_sns SigningCertURL not validated in verify_message/1
 CVE-2026-47074	Hex	ex_aws_sns	2.0.1	2.3.5	HIGH	ex_aws_sns: Trusted-attacker `SigningCertURL` permits complete SNS signature bypass
 CVE-2026-44700	Hex	ex_webrtc	0	0.15.1	HIGH	ex_webrtc client-role handshake is missing DTLS peer fingerprint validation
 CVE-2026-44700	Hex	ex_webrtc	0.16.0	0.16.1	HIGH	ex_webrtc client-role handshake is missing DTLS peer fingerprint validation
 CVE-2026-119434	Hex	ezstd	1.0.5	1.2.5	MEDIUM	Decompression bomb in ezstd:decompress_using_ddict/2 allows BEAM memory exhaustion via unbounded output buffer
+CVE-2026-130411	Hex	flop	0.27.0	0.27.3	MEDIUM	Code execution through deserialization of pagination cursors in flop
+CVE-2026-130411	Hex	flop	0.28.0	0.28.1	MEDIUM	Code execution through deserialization of pagination cursors in flop
+CVE-2026-130411	Hex	flop	0.29.0	0.29.2	MEDIUM	Code execution through deserialization of pagination cursors in flop
+CVE-2026-130411	Hex	flop	0.8.0	0.26.7	MEDIUM	Code execution through deserialization of pagination cursors in flop
 CVE-2026-121808	Hex	grpc	0.4.0	1.0.0	MEDIUM	Memory exhaustion via compressed Erlang terms in the elixir-grpc Erlpack codec
 CVE-2026-121809	Hex	grpc	0.3.1	1.0.0	MEDIUM	CPU exhaustion via a truncated gRPC message on streaming RPCs in elixir-grpc grpc_server
 CVE-2026-124278	Hex	grpc	0.8.0	1.0.0	MEDIUM	Path bindings ignored for gRPC Content-Types on transcoded routes in elixir-grpc grpc_server
@@ -9565,8 +9649,8 @@ CVE-2026-124279	Hex	grpc_server	1.0.0	1.1.0	MEDIUM	Streaming request body limit 
 CVE-2026-71397	Hex	grpc_server	1.0.0	1.0.6	MEDIUM	Unbounded request body accumulation on streaming RPCs causes memory exhaustion in grpc_server
 CVE-2026-54894	Hex	guardian	0.1.0	2.4.1	MEDIUM	Atom-table exhaustion denial of service in Guardian via unbounded atom creation from binary keys
 CVE-2026-55733	Hex	guardian	2.0.0	2.4.1	MEDIUM	Atom-table exhaustion denial of service in Guardian permissions AtomEncoding via unbounded atom creation
-CVE-2026-55734	Hex	guardian	2.0.0	2.4.1	MEDIUM	guardian atom exhaustion in Guardian.Permissions.encode_permissions!/1
-CVE-2026-55735	Hex	guardian	1.0.0	2.4.1	MEDIUM	Guardian.revoke/3 acts on unverified token claims, allowing forged-token session revocation
+CVE-2026-55734	Hex	guardian	1.0.0-beta.0	2.4.1	MEDIUM	guardian atom exhaustion in Guardian.Permissions.encode_permissions!/1
+CVE-2026-55735	Hex	guardian	1.0.0-beta.0	2.4.1	MEDIUM	Guardian.revoke/3 acts on unverified token claims, allowing forged-token session revocation
 CVE-2026-43966	Hex	gun	0	2.4.0	MEDIUM	cowboy and gun affected by an HTTP Request/Response Splitting vulnerability
 CVE-2026-43972	Hex	gun	2.0.0	2.4.0	MEDIUM	gun_http2 has an Origin Validation Error vulnerability
 CVE-2026-43972	Hex	gun	2.0.0-pre.2	2.4.0	MEDIUM	gun HTTP/2 PUSH_PROMISE authority not validated against connection origin allows cross-origin cookie injection
@@ -9603,7 +9687,7 @@ CVE-2026-105274	Hex	hex_core	0.1.0	0.20.0	MEDIUM	hex_core decompresses registry 
 CVE-2026-21619	Hex	hex_core	0	0.12.1	LOW	hex_core has Unsafe Deserialization of Erlang Terms
 CVE-2026-21619	Hex	hex_core	0.1.0	0.12.1	MEDIUM	Unsafe Deserialization of Erlang Terms in hex_core
 CVE-2026-96596	Hex	hex_core	0.14.0	0.20.1	MEDIUM	erl_tar:extract/2 loops forever on a GNU sparse member with a trailing hole
-CVE-2026-58226	Hex	hpax	0.1.1	1.0.4	MEDIUM	Unauthenticated denial-of-service via unbounded HPACK integer decoding in hpax
+CVE-2026-58226	Hex	hpax	0.1.0	1.0.4	MEDIUM	Unauthenticated denial-of-service via unbounded HPACK integer decoding in hpax
 CVE-2026-66370	Hex	html_sanitize_ex	0.3.1	1.4.5	MEDIUM	html_sanitize_ex HTML5 scrubber keeps attacker-supplied form-association attributes, allowing form hijacking
 CVE-2026-66370	Hex	html_sanitize_ex	1.5.0-rc.0	1.5.3	MEDIUM	html_sanitize_ex HTML5 scrubber keeps attacker-supplied form-association attributes, allowing form hijacking
 CVE-2026-66829	Hex	html_sanitize_ex	0.3.1	1.4.5	MEDIUM	html_sanitize_ex HTML5 scrubber keeps attacker-supplied meta refresh, allowing forced cross-origin redirection
@@ -9694,6 +9778,7 @@ CVE-2026-75759	Hex	oidcc	3.2.0-beta.1	3.9.0	MEDIUM	Encrypted ID token or JARM re
 CVE-2026-66883	Hex	oidcc_plug	0.1.0-alpha.3	0.5.0	MEDIUM	Oidcc.Plug.Authorize user agent session binding inert due to case-sensitive header lookup
 CVE-2026-66884	Hex	oidcc_plug	0.2.0-beta.1	0.5.0	MEDIUM	Oidcc.Plug.AuthorizationCallback accepts callbacks with no authorize session or no state parameter, defeating CSRF prot…
 CVE-2020-15150	Hex	paginator	0	1.0.0	CRITICAL	Remote Code Execution in paginator
+CVE-2026-118898	Hex	partisan	3.0.0	6.4.0	MEDIUM	partisan decodes peer-plane frames with binary_to_term before authentication, allowing a remote VM abort
 CVE-2017-1000163	Hex	phoenix	0	1.0.6	MEDIUM	Phoenix Arbitrary URL Redirect
 CVE-2017-1000163	Hex	phoenix	1.1.0	1.1.8	MEDIUM	Phoenix Arbitrary URL Redirect
 CVE-2017-1000163	Hex	phoenix	1.2.0	1.2.3	MEDIUM	Phoenix Arbitrary URL Redirect
@@ -9755,11 +9840,11 @@ CVE-2026-54892	Hex	plug	1.19.0	1.19.3	MEDIUM	Plug: quadratic-time decoding of ne
 CVE-2026-56813	Hex	plug	0.1.0	1.16.6	MEDIUM	Cookie attribute injection in Plug.Conn.Cookies.encode/2
 CVE-2026-56813	Hex	plug	1.17.0	1.17.4	MEDIUM	Cookie attribute injection in Plug.Conn.Cookies.encode/2
 CVE-2026-56813	Hex	plug	1.18.0	1.18.5	MEDIUM	Cookie attribute injection in Plug.Conn.Cookies.encode/2
-CVE-2026-56813	Hex	plug	1.19.1	1.19.5	MEDIUM	Cookie attribute injection in Plug.Conn.Cookies.encode/2
+CVE-2026-56813	Hex	plug	1.19.0	1.19.5	MEDIUM	Cookie attribute injection in Plug.Conn.Cookies.encode/2
 CVE-2026-56813	Hex	plug	1.20.0	1.20.3	MEDIUM	Cookie attribute injection in Plug.Conn.Cookies.encode/2
 CVE-2026-56814	Hex	plug	1.17.0	1.17.4	MEDIUM	Plug: multipart :length limit is not charged for part headers, enabling unbounded temp-file creation (denial of service)
 CVE-2026-56814	Hex	plug	1.18.0	1.18.5	MEDIUM	Plug: multipart :length limit is not charged for part headers, enabling unbounded temp-file creation (denial of service)
-CVE-2026-56814	Hex	plug	1.19.1	1.19.5	MEDIUM	Plug: multipart :length limit is not charged for part headers, enabling unbounded temp-file creation (denial of service)
+CVE-2026-56814	Hex	plug	1.19.0	1.19.5	MEDIUM	Plug: multipart :length limit is not charged for part headers, enabling unbounded temp-file creation (denial of service)
 CVE-2026-56814	Hex	plug	1.20.0	1.20.3	MEDIUM	Plug: multipart :length limit is not charged for part headers, enabling unbounded temp-file creation (denial of service)
 CVE-2026-56814	Hex	plug	1.4.0-rc.0	1.16.6	MEDIUM	Plug: multipart :length limit is not charged for part headers, enabling unbounded temp-file creation (denial of service)
 CVE-2026-8468	Hex	plug	1.16.0	1.16.3	MEDIUM	Unbounded buffer accumulation in multipart header parsing causes denial of service in plug
@@ -9805,7 +9890,7 @@ CVE-2026-48596	Hex	tesla	0.8.0	1.18.3	MEDIUM	CRLF injection in Tesla.Multipart.a
 CVE-2026-48597	Hex	tesla	1.3.0	1.18.3	MEDIUM	Atom table exhaustion via untrusted URL scheme in Tesla.Adapter.Mint
 CVE-2026-48598	Hex	tesla	0.8.0	1.18.3	MEDIUM	CRLF injection in Tesla.Multipart disposition parameters allows multipart part header injection
 CVE-2026-109823	Hex	tidewave	0.8.0	0.9.2	MEDIUM	Host filesystem path disclosure via DNS rebinding
-CVE-2026-55954	Hex	ueberauth_apple	0.1.0	0.6.2	MEDIUM	Missing ID token claim validation in ueberauth_apple allows account takeover
+CVE-2026-55954	Hex	ueberauth_apple	0.6.0-rc.0	0.6.2	MEDIUM	Missing ID token claim validation in ueberauth_apple allows account takeover
 CVE-2026-82710	Hex	usage_rules	0.1.18	1.2.8	MEDIUM	Terminal escape sequence injection in mix usage_rules.search_docs via package documentation metadata
 CVE-2026-28807	Hex	wisp	2.1.1	2.2.1	MEDIUM	Path Traversal in wisp.serve_static allows arbitrary file read
 CVE-2026-32145	Hex	wisp	0	2.2.2	HIGH	wisp has Allocation of Resources Without Limits or Throttling
@@ -16891,6 +16976,10 @@ CVE-2020-6950	Maven	org.glassfish:mojarra-parent	0	2.3.14	HIGH	Directory travers
 CVE-2022-36663	Maven	org.gluu:oxauth-common	0	4.4.1	CRITICAL	Gluu Oxauth before v4.4.1 vulnerable to Server-Side Request Forgery attacks via a crafted request_uri parameter
 CVE-2019-11065	Maven	org.gradle:gradle-core	1.4	5.4.0	MEDIUM	Insecure transport protocol in Gradle
 CVE-2019-16370	Maven	org.gradle:gradle-core	0	6.0	LOW	Use of a weak cryptographic algorithm in Gradle
+CVE-2026-22816	Maven	org.gradle:gradle-core	0	8.14.4	HIGH	Gradle causes Failure to disable repositories can expose builds to malicious artifacts
+CVE-2026-22816	Maven	org.gradle:gradle-core	9.0.0	9.3.0	HIGH	Gradle causes Failure to disable repositories can expose builds to malicious artifacts
+CVE-2026-22865	Maven	org.gradle:gradle-core	0	8.14.4	HIGH	Gradle causes failure to disable repositories exposing builds to malicious artifacts
+CVE-2026-22865	Maven	org.gradle:gradle-core	9.0.0	9.3.0	HIGH	Gradle causes failure to disable repositories exposing builds to malicious artifacts
 CVE-2018-1000817	Maven	org.grails.plugins:asset-pipeline	0	2.14.1	HIGH	Asset Pipeline Grails Plugin vulnerable to Path Traversal
 CVE-2018-1000817	Maven	org.grails.plugins:asset-pipeline	2.15.0	2.15.1	HIGH	Asset Pipeline Grails Plugin vulnerable to Path Traversal
 CVE-2018-1000817	Maven	org.grails.plugins:asset-pipeline	3.0.0	3.0.6	HIGH	Asset Pipeline Grails Plugin vulnerable to Path Traversal
@@ -18588,6 +18677,8 @@ CVE-2026-77421	Maven	org.jline:jline-builtins	3.0.0	3.30.15	MEDIUM	JLine: ReDoS 
 CVE-2026-77421	Maven	org.jline:jline-builtins	4.0.0	4.3.1	MEDIUM	JLine: ReDoS in Nano Editor Regex Search Mode
 CVE-2026-77422	Maven	org.jline:jline-builtins	3.0.0	3.30.15	HIGH	JLine: ReDoS in Built-in grep Command Amplified by Automatic `.*` Wrapping
 CVE-2026-77422	Maven	org.jline:jline-builtins	4.0.0	4.3.1	HIGH	JLine: ReDoS in Built-in grep Command Amplified by Automatic `.*` Wrapping
+CVE-2026-77423	Maven	org.jline:jline-builtins	0	3.30.15	HIGH	jline3 leads to ReDoS in Built-in Less Viewer Search
+CVE-2026-77423	Maven	org.jline:jline-builtins	4.0.0	4.3.1	HIGH	jline3 leads to ReDoS in Built-in Less Viewer Search
 CVE-2023-50572	Maven	org.jline:jline-parent	0	3.25.0	MEDIUM	JLine vulnerable to out of memory error
 CVE-2026-77420	Maven	org.jline:jline-reader	3.0.0	3.30.15	MEDIUM	JLine: ReDoS via `HISTORY_IGNORE` Configuration Variable
 CVE-2026-77420	Maven	org.jline:jline-reader	4.0.0	4.3.1	MEDIUM	JLine: ReDoS via `HISTORY_IGNORE` Configuration Variable
@@ -29417,6 +29508,10 @@ CVE-2026-79752	Packagist	cakephp/database	5.3.0	5.3.7	CRITICAL	CakePHP: Multiple
 CVE-2026-54614	Packagist	cakephp/debug_kit	0	4.10.3	MEDIUM	cakephp/debug_kit: MailPreview contains unsafe reflection
 CVE-2026-54614	Packagist	cakephp/debug_kit	5.0.0	5.2.4	MEDIUM	cakephp/debug_kit: MailPreview contains unsafe reflection
 CVE-2026-54713	Packagist	cakephp/queue	0.1.10	2.3.1	LOW	cakephp/queue's Incomplete Comparison in getUniqueId vulnerable to collisions
+CVE-2026-59191	Packagist	cakephp/twig-view	0	1.3.3	MEDIUM	TwigView FileLoader may allow arbitrary file reads through user-controlled template paths
+CVE-2026-59191	Packagist	cakephp/twig-view	2.0.0	2.1.2	MEDIUM	TwigView FileLoader may allow arbitrary file reads through user-controlled template paths
+CVE-2026-59192	Packagist	cakephp/twig-view	0	1.3.3	MEDIUM	Cakephp twig-view unserialize Twig filter allows arbitrary object deserialization
+CVE-2026-59192	Packagist	cakephp/twig-view	2.0.0	2.1.2	MEDIUM	Cakephp twig-view unserialize Twig filter allows arbitrary object deserialization
 CVE-2020-8818	Packagist	cardgate/magento2	0	2.0.33	HIGH	Origin Validation Error in Magento 2
 CVE-2020-8819	Packagist	cardgate/woocommerce	0	3.1.16	HIGH	CardGate Payments plugin for WooCommerce does not validate request origin
 GHSA-2m5g-8xpw-42vp	Packagist	cartalyst/sentry	0	2.1.7	HIGH	OpenCFP Framework (Sentry) Account takeover via null password reset codes
@@ -30584,7 +30679,7 @@ CVE-2025-47703	Packagist	drupal/cookies	0	1.2.14	MEDIUM	The COOKIES module prote
 CVE-2025-48914	Packagist	drupal/cookies	0	1.2.15	MEDIUM	This module provides a format filter, which allows you to "disable" certain HTML elements (e.g. remove their src attrib…
 CVE-2025-48915	Packagist	drupal/cookies	0	1.2.15	MEDIUM	The COOKIES module protects users from executing JavaScript code provided by third parties, e.g., to display ads or tra…
 CVE-2025-8092	Packagist	drupal/cookies	0	1.2.16	MEDIUM	This module allows you to manage video media items using the COOKiES module (disabling external video elements). These…
-DRUPAL-CONTRIB-2026-334	Packagist	drupal/cookies	0	1.2.17	MEDIUM	This module enables you to manage user consent for external services, such as embedded videos. The COOKiES Video submod…
+CVE-2026-126743	Packagist	drupal/cookies	0	1.2.17	MEDIUM	This module enables you to manage user consent for external services, such as embedded videos. The COOKiES Video submod…
 CVE-2025-7392	Packagist	drupal/cookies_addons	1.0.0	1.2.4	MEDIUM	This module provides a format filter, which allows you to "disable" iframes (e.g. remove their src attribute) specified…
 CVE-2011-2687	Packagist	drupal/core	7.0	7.3	HIGH	Drupal Access Control Bypass
 CVE-2016-3162	Packagist	drupal/core	7.0	7.43	HIGH	Drupal File upload access bypass and denial of service
@@ -30849,6 +30944,9 @@ CVE-2026-132165	Packagist	drupal/core	11.4.0	11.4.13	MEDIUM	***Update:** the Sec
 CVE-2026-132166	Packagist	drupal/core	0	10.6.22	MEDIUM	Drupal core contains a chain of methods that could be exploitable when an insecure deserialization vulnerability exists…
 CVE-2026-132166	Packagist	drupal/core	11.0.0	11.3.22	MEDIUM	Drupal core contains a chain of methods that could be exploitable when an insecure deserialization vulnerability exists…
 CVE-2026-132166	Packagist	drupal/core	11.4.0	11.4.13	MEDIUM	Drupal core contains a chain of methods that could be exploitable when an insecure deserialization vulnerability exists…
+CVE-2026-136716	Packagist	drupal/core	0	10.6.23	MEDIUM	Drupal core ships with an `install.php` file for installing Drupal core.  If you have already [secured the installer](h…
+CVE-2026-136716	Packagist	drupal/core	11.0.0	11.3.23	MEDIUM	Drupal core ships with an `install.php` file for installing Drupal core.  If you have already [secured the installer](h…
+CVE-2026-136716	Packagist	drupal/core	11.4.0	11.4.14	MEDIUM	Drupal core ships with an `install.php` file for installing Drupal core.  If you have already [secured the installer](h…
 CVE-2026-15916	Packagist	drupal/core	0	10.6.13	MEDIUM	The Image module allows you to define and configure image fields.  The module doesn't sufficiently check access to imag…
 CVE-2026-15916	Packagist	drupal/core	11.0.0	11.1.0	MEDIUM	The Image module allows you to define and configure image fields.  The module doesn't sufficiently check access to imag…
 CVE-2026-15916	Packagist	drupal/core	11.1.0	11.2.0	MEDIUM	The Image module allows you to define and configure image fields.  The module doesn't sufficiently check access to imag…
@@ -36193,6 +36291,7 @@ CVE-2025-43717	Packagist	pear/http_request2	0	2.7.0	MEDIUM	PEAR HTTP_Request2 vu
 CVE-2021-43561	Packagist	pegasus/google-for-jobs	0	1.5.1	MEDIUM	Cross-site Scripting in pegasus/google-for-jobs
 CVE-2021-43561	Packagist	pegasus/google-for-jobs	2.0.0	2.1.1	MEDIUM	Cross-site Scripting in pegasus/google-for-jobs
 GHSA-2p6g-gjp8-ggg9	Packagist	personnummer/personnummer	0	3.0.2	LOW	personnummer/php vulnerable to Improper Input Validation
+CVE-2026-65973	Packagist	petebishwhip/laradocs	0.4.0	1.0.0	MEDIUM	laradocs  Command injection via unescaped Node.js binary path in KaTeX SSR
 CVE-2026-54736	Packagist	phalcon/cphalcon	0	5.14.1	HIGH	Phalcon: Non-constant-time HMAC verification in `Encryption\Crypt::decrypt` (timing side-channel)
 CVE-2026-57584	Packagist	phalcon/cphalcon	0	5.15.0	HIGH	Phalcon: Catastrophic backtracking (ReDoS) in the default Phalcon Router route lead to remote unauthenticated DoS
 CVE-2026-59989	Packagist	phalcon/cphalcon	0	5.16.0	CRITICAL	Phalcon Volt compiler `join` filter compile-time PHP code injection (SSTI leads to RCE)
@@ -36948,6 +37047,7 @@ CVE-2026-49260	Packagist	pontedilana/php-weasyprint	0	2.5.1	HIGH	php-weasyprint:
 CVE-2026-49286	Packagist	pontedilana/php-weasyprint	0	2.6.0	HIGH	PhpWeasyPrint vulnerable to PHAR deserialization via output filename (CVE-2023-28115 case-insensitive bypass)
 CVE-2026-49358	Packagist	pontedilana/php-weasyprint	0	2.6.0	LOW	PhpWeasyPrint vulnerable to arbitrary file deletion at shutdown via public $temporaryFiles
 CVE-2026-49359	Packagist	pontedilana/php-weasyprint	0	2.6.0	MEDIUM	PhpWeasyPrint vulnerable to SSRF and local file disclosure via the attachment option
+CVE-2026-65971	Packagist	power-components/livewire-powergrid	6.0.0	6.10.4	HIGH	livewire-powergrid: SQL injection via sortDirection in naturalSort queries
 CVE-2026-115463	Packagist	poweradmin/poweradmin	4.0.0	4.2.6	HIGH	Poweradmin: The email second factor is an mt_rand() six-digit code verified with no attempt limit or lockout, so an att…
 CVE-2026-115463	Packagist	poweradmin/poweradmin	4.3.0	4.3.5	HIGH	Poweradmin: The email second factor is an mt_rand() six-digit code verified with no attempt limit or lockout, so an att…
 CVE-2026-115463	Packagist	poweradmin/poweradmin	4.4.0	4.4.1	HIGH	Poweradmin: The email second factor is an mt_rand() six-digit code verified with no attempt limit or lockout, so an att…
@@ -39075,6 +39175,10 @@ CVE-2023-50462	Packagist	t3s/content-consent	2.0.0	2.0.2	MEDIUM	Insecure Direct 
 CVE-2022-0602	Packagist	tastyigniter/tastyigniter	0	3.3.0	HIGH	Cross-site Scripting in TastyIgniter
 CVE-2024-44313	Packagist	tastyigniter/tastyigniter	0	4.0.0	HIGH	TastyIgniter Has an Incorrect Access Control Vulnerability via `invoice()` Function
 CVE-2024-44314	Packagist	tastyigniter/tastyigniter	0	4.0.0	MEDIUM	TastyIgniter Has an Incorrect Access Control Vulnerability
+CVE-2026-69177	Packagist	tastyigniter/tastyigniter	0	4.3.1	MEDIUM	TastyIgniter allows stored XSS via file upload
+CVE-2026-69178	Packagist	tastyigniter/tastyigniter	0	4.3.1	CRITICAL	TastyIgniter mail template editor allows remote code execution via server-side template injection
+CVE-2026-69179	Packagist	tastyigniter/tastyigniter	0	4.3.1	CRITICAL	TastyIgniter allows Remote Code Execution (RCE) via Unrestricted file upload in Media Manager
+CVE-2026-69181	Packagist	tastyigniter/tastyigniter	0	4.3.1	HIGH	TastyIgniter permits Path Traversal in Media Upload
 CVE-2024-56520	Packagist	tecnickcom/tc-lib-pdf-font	0	2.6.4	MEDIUM	tecnickcom/tc-lib-pdf-font mishandles fonts
 CVE-2018-17057	Packagist	tecnickcom/tcpdf	0	6.2.22	CRITICAL	TCPDF vulnerable to attackers triggering deserialization of arbitrary data
 CVE-2024-22640	Packagist	tecnickcom/tcpdf	0	6.7.5	MEDIUM	TCPDF vulnerable to Regular Expression Denial of Service
@@ -40654,6 +40758,8 @@ CVE-2026-33684	Packagist	wwbn/avideo	0	29.0	MEDIUM	AVideo's Privilege Escalation
 CVE-2026-33692	Packagist	wwbn/avideo	0	29.0	HIGH	AVideo Vulnerable to Unauthenticated .env File Exposure via Official Docker Compose Configuration
 CVE-2026-33731	Packagist	wwbn/avideo	0	29.0	MEDIUM	AVideo has an Authorize.Net Webhook Signature Bypass that Enables Wallet Balance Inflation via Forged Payment Data
 CVE-2026-33767	Packagist	wwbn/avideo	0	26.0	HIGH	AVideo has SQL Injection via Partial Prepared Statement — videos_id Concatenated Directly into Query
+CVE-2026-63304	Packagist	wwbn/avideo	0	29.1.0	HIGH	AVideo API vulnerable to OS command injection through an unescaped FFmpeg process keyword
+CVE-2026-63305	Packagist	wwbn/avideo	0	29.1.0	HIGH	AVideo API FFmpeg process permits OS command injection via notifyCode/callback
 GHSA-2fch-hv74-fgw9	Packagist	wwbn/avideo	0	12.4	HIGH	Cross site scripting (XSS) in wwbn/avideo
 CVE-2021-4303	Packagist	xataface/xataface	0	3.0.0	MEDIUM	Xataface vulnerable to Cross-site Scripting
 CVE-2021-26642	Packagist	xpressengine/xpressengine	0	3.0.15	CRITICAL	XpressEngine vulnerable to Unrestricted Upload of File with Dangerous Type
@@ -41545,6 +41651,7 @@ CVE-2026-49818	PyPI	apache-airflow-providers-samba	0	4.12.6	MEDIUM	Apache Airflo
 CVE-2026-50203	PyPI	apache-airflow-providers-sftp	0	5.8.1	CRITICAL	Apache Airflow SFTP provider: Path traversal in SFTPHook.retrieve_directory
 CVE-2023-39441	PyPI	apache-airflow-providers-smtp	0	1.3.0	MEDIUM	Apache Airflow missing Certificate Validation
 CVE-2026-41016	PyPI	apache-airflow-providers-smtp	2.0.0	3.0.0	MEDIUM	apache-airflow-providers-smtp: No certificate validation on SMTP STARTTLS connections in SMTP provider
+CVE-2026-49267	PyPI	apache-airflow-providers-smtp	2.0.0	3.2.2	MEDIUM	Apache Airflow's EmailOperator and the underlying `airflow.utils.email` helpers established SMTP STARTTLS connections w…
 CVE-2025-50213	PyPI	apache-airflow-providers-snowflake	0	6.4.0	CRITICAL	Apache Airflow Providers Snowflake package allows for Special Element Injection via CopyFromExternalStageToSnowflakeOpe…
 CVE-2026-81930	PyPI	apache-airflow-providers-snowflake	0	6.18.0	MEDIUM	Apache Airflow's Snowflake provider did not validate the connection's `account` and `region` fields before interpolatin…
 CVE-2026-68871	PyPI	apache-airflow-providers-yandex	0	4.5.1	MEDIUM	Apache Airflow Yandex Lockbox backend allows cross-team secret disclosure
@@ -41886,6 +41993,7 @@ CVE-2020-36846	PyPI	brotli	0	1.0.8	MEDIUM	Integer overflow in the bundled Brotli
 CVE-2025-6176	PyPI	brotli	0	1.2.0	HIGH	Scrapy is vulnerable to a denial of service (DoS) attack due to flaws in brotli decompression implementation
 CVE-2026-111497	PyPI	brotli	0	1.2.1	MEDIUM	Out-of-bounds write in the Brotli decoder ("Node2Shell") also affects the PyPI Brotli package
 CVE-2026-111497	PyPI	brotli	1.0.3	1.2.1	CRITICAL	Brotli: Out-of-bounds write in the Brotli decoder ("Node2Shell") also affects the PyPI Brotli package
+CVE-2020-36846	PyPI	brotlicffi	0	1.0.9.0	MEDIUM	Integer overflow in the bundled Brotli C library
 CVE-2026-111497	PyPI	brotlicffi	0	1.2.1.0	MEDIUM	Out-of-bounds write in the brotlicffi decoder ("Node2Shell") also affects the PyPI Brotli package
 CVE-2026-111497	PyPI	brotlicffi	1.0.3	1.2.1.0	CRITICAL	Brotli: Out-of-bounds write in the Brotli decoder ("Node2Shell") also affects the PyPI Brotli package
 CVE-2025-47241	PyPI	browser-use	0	0.1.45	CRITICAL	Browser Use allows bypassing `allowed_domains` by putting a decoy domain in http auth username portion of a URL
@@ -42109,6 +42217,8 @@ CVE-2022-4527	PyPI	collective-task	0	3.0.10	MEDIUM	A vulnerability was found in 
 CVE-2026-22777	PyPI	comfy-cli	0	3.39.2	HIGH	ComfyUI-Manager is Vulnerable to CRLF Injection in Configuration Handler
 CVE-2026-22777	PyPI	comfy-cli	4.0.0	4.0.5	HIGH	ComfyUI-Manager is Vulnerable to CRLF Injection in Configuration Handler
 CVE-2025-67303	PyPI	comfyui-manager	0	3.38	HIGH	ComfyUI-Manager has an Unprotected Alternate Channel (CWE-420)
+CVE-2026-22777	PyPI	comfyui-manager	0	3.39.2	MEDIUM	ComfyUI-Manager is Vulnerable to CRLF Injection in Configuration Handler
+CVE-2026-22777	PyPI	comfyui-manager	4.0.0	4.0.5	MEDIUM	ComfyUI-Manager is Vulnerable to CRLF Injection in Configuration Handler
 CVE-2023-36566	PyPI	commondatamodel-objectmodel	0	1.7.4	MEDIUM	Microsoft Common Data Model SDK Denial of Service Vulnerability
 CVE-2026-45725	PyPI	compliance-trestle	0	3.12.2	HIGH	compliance-trestle Remote Fetching Mechanism has an Arbitrary File Write via Cache Path Traversal
 CVE-2026-45725	PyPI	compliance-trestle	4.0.0	4.0.3	HIGH	compliance-trestle Remote Fetching Mechanism has an Arbitrary File Write via Cache Path Traversal
@@ -45049,6 +45159,7 @@ CVE-2026-100846	PyPI	monai	0	1.6.0	HIGH	MONAI: Unsafe functions lead to pickle d
 CVE-2026-100846	PyPI	monai	0	1.5.2	MEDIUM	MONAI before 1.5.2 contains a deserialization of untrusted data vulnerability in the algo_from_pickle function in monai…
 CVE-2026-21851	PyPI	monai	0	1.5.2	MEDIUM	MONAI has Path Traversal (Zip Slip) in NGC Private Bundle Download
 CVE-2026-48705	PyPI	monai	0	1.6.1	CRITICAL	MONAILabel Server Crash and Silent Inference Corruption via Crafted DICOM (pydicom DS/IS Validation Bypass)
+CVE-2026-133968	PyPI	monailabel	0	0.8.6	MEDIUM	monailabel (aka MONAI Label) before 0.8.6 allows directory traversal, with resultant remote code execution, via the ima…
 CVE-2026-24130	PyPI	moonraker	0	0.10.0	LOW	Moonraker affected by LDAP search filter injection
 CVE-2022-25568	PyPI	motioneye	0	0.43.1b1	HIGH	MotionEye allows attackers to access sensitive information
 CVE-2025-47782	PyPI	motioneye	0.43.1b1	0.43.1b4	HIGH	motionEye vulnerable to RCE in add_camera Function Due to unsafe command execution
@@ -48174,6 +48285,7 @@ CVE-2026-15925	PyPI	snowflake-connector-python	0	3.18.1	CRITICAL	Snowflake Conne
 CVE-2026-15925	PyPI	snowflake-connector-python	4.0.0	4.7.1	CRITICAL	Snowflake Connector for Python improperly verifies TLS hostnames
 CVE-2026-86597	PyPI	snowflake-connector-python	0	4.7.3	MEDIUM	Snowflake drivers writes sensitive information to logs
 CVE-2026-15736	PyPI	snowflake-sqlalchemy	1.1.6	1.11.0	HIGH	Snowflake SQLAlchemy affected by SQL injection and local file disclosure vulnerabilities
+CVE-2026-64855	PyPI	soapbar	0	0.13.0	HIGH	soapbar: verify_envelope_bsp accepts an unauthenticated embedded certificate (signature forgery / authentication bypass)
 CVE-2014-3243	PyPI	soappy	0	0.12.6	MEDIUM	SOAPpy vulnerable to XXE attacks
 CVE-2024-32879	PyPI	social-auth-app-django	0	5.4.1	MEDIUM	social-auth-app-django affected by Improper Handling of Case Sensitivity
 CVE-2025-61783	PyPI	social-auth-app-django	0	5.6.0	MEDIUM	Python Social Auth - Django has unsafe account association
@@ -55574,6 +55686,7 @@ CVE-2020-4054	RubyGems	sanitize	3.0.0	5.2.1	HIGH	Cross-site Scripting in Sanitiz
 CVE-2023-23627	RubyGems	sanitize	5.0.0	6.0.1	MEDIUM	Improper neutralization of `noscript` element content may allow XSS in Sanitize
 CVE-2023-36823	RubyGems	sanitize	3.0.0	6.0.2	HIGH	Sanitize vulnerable to Cross-site Scripting via insufficient neutralization of `style` element content
 CVE-2026-53510	RubyGems	savon	0.9.8	2.17.2	HIGH	Savon::Model evaluates WSDL operation names as Ruby source
+CVE-2026-63410	RubyGems	secp256k1-native	0	0.18.0	MEDIUM	secp256k1-native has a compiler-induced timing side channel in scalar multiplication
 CVE-2020-5216	RubyGems	secure_headers	0	3.9.0	MEDIUM	Limited header injection when using dynamic overrides with user input in RubyGems secure_headers
 CVE-2020-5216	RubyGems	secure_headers	5.0.0	5.2.0	MEDIUM	Limited header injection when using dynamic overrides with user input in RubyGems secure_headers
 CVE-2020-5216	RubyGems	secure_headers	6.0.0	6.3.0	MEDIUM	Limited header injection when using dynamic overrides with user input in RubyGems secure_headers
@@ -55848,7 +55961,7 @@ CVE-2022-39397	crates.io	aliyun-oss-client	0.0.0-0	0.8.1	MEDIUM	`aliyun-oss-clie
 CVE-2025-62370	crates.io	alloy-dyn-abi	0	0.8.26	HIGH	alloy-dyn-abi has DoS vulnerability on `alloy_dyn_abi::TypedData` hashing
 CVE-2025-62370	crates.io	alloy-dyn-abi	0.0.0-0	0.8.26	MEDIUM	DoS vulnerability on `alloy_dyn_abi::TypedData` hashing
 CVE-2025-62370	crates.io	alloy-dyn-abi	1.0.0	1.4.1	HIGH	alloy-dyn-abi has DoS vulnerability on `alloy_dyn_abi::TypedData` hashing
-RUSTSEC-2024-0362	crates.io	alloy-json-abi	0.0.0-0	0.7.7	MEDIUM	Stack overflow when parsing specially crafted JSON ABI strings
+RUSTSEC-2024-0362	crates.io	alloy-json-abi	0.0.0-0	0.8.0	MEDIUM	Stack overflow when parsing specially crafted JSON ABI strings
 CVE-2019-15542	crates.io	ammonia	0	2.1.0	HIGH	Uncontrolled recursion in ammonia
 CVE-2019-15542	crates.io	ammonia	0.0.0-0	2.1.0	MEDIUM	Uncontrolled recursion leads to abort in HTML serialization
 CVE-2021-38193	crates.io	ammonia	0	2.1.3	MEDIUM	Cross-site Scripting in ammonia
@@ -56741,6 +56854,7 @@ CVE-2021-45686	crates.io	csv-sniffer	0.0.0-0	0.2.0	MEDIUM	`Read` on uninitialize
 RUSTSEC-2026-0385	crates.io	ctutils	0.0.0-0	0.4.4	MEDIUM	Non-constant-time mask generation and `u128` comparisons
 CVE-2024-58262	crates.io	curve25519-dalek	0	4.1.3	LOW	curve25519-dalek has timing variability in `curve25519-dalek`'s `Scalar29::sub`/`Scalar52::sub`
 CVE-2024-58262	crates.io	curve25519-dalek	0.0.0-0	4.1.3	MEDIUM	Timing variability in `curve25519-dalek`'s `Scalar29::sub`/`Scalar52::sub`
+RUSTSEC-2026-0620	crates.io	curve25519-dalek	1.1.0	5.1.0	MEDIUM	Scalar Multiplication Arithmetic Bug in AVX-512 Backend
 RUSTSEC-2026-0202	crates.io	cxx	0.0.0-0	1.0.195	MEDIUM	`let_cxx_string!` uses uninitialized value due to exception safety violations
 RUSTSEC-2026-0129	crates.io	dahl-salso	0.0.0-0	0.6.8	MEDIUM	Buffer overflow in `Clusterings::from_i32_column_major_order()`
 RUSTSEC-2026-0411	crates.io	dahl-salso	0.0.0-0	0.7.0	MEDIUM	Out-of-bounds read in `Log2Cache::nlog2n()`, `nlog2n_difference()` and `plog2p()`
@@ -56833,6 +56947,8 @@ RUSTSEC-2025-0105	crates.io	direct_ring_buffer	0.0.0-0	0.2.2	MEDIUM	Uninitialize
 CVE-2020-36470	crates.io	disrustor	0	0.3.0	MEDIUM	Data race in disrustor
 CVE-2020-36470	crates.io	disrustor	0.0.0-0	0.3.0	MEDIUM	RingBuffer can create multiple mutable references and cause data races
 RUSTSEC-2026-0310	crates.io	domain	0.0.0-0	0.12.3	MEDIUM	Various panics, soundness and resource exhaustion issues
+RUSTSEC-2026-0602	crates.io	dryoc	0.0.0-0	2.0.1	MEDIUM	Ed25519 signing key pairs with an inconsistent embedded public key are accepted
+RUSTSEC-2026-0603	crates.io	dryoc	0.0.0-0	1.0.0	MEDIUM	X25519 accepts low-order public keys, yielding session keys computable without a private key
 CVE-2020-35903	crates.io	dync	0	0.5.0	MEDIUM	Out of bounds read in dync
 CVE-2020-35903	crates.io	dync	0.0.0-0	0.5.0	MEDIUM	VecCopy allows misaligned access to elements
 CVE-2026-42559	crates.io	dynoxide-rs	0.9.3	0.9.13	HIGH	dynoxide: DNS rebinding and cross-origin CSRF via MCP HTTP transport
@@ -56848,6 +56964,14 @@ GHSA-qvc4-78gw-pv8p	crates.io	enumflags2	0.7.0	0.7.7	MEDIUM	Adverserial use of `
 RUSTSEC-2023-0035	crates.io	enumflags2	0.7.0	0.7.7	MEDIUM	Adverserial use of `make_bitflags!` macro can cause undefined behavior
 RUSTSEC-2026-0198	crates.io	error-stack	0.0.0-0	0.8.0	MEDIUM	`Report::frames_mut` allows aliased mutable references
 CVE-2025-53359	crates.io	ethereum	0	0.18.0	MEDIUM	ethereum does not check transaction malleability for EIP-2930, EIP-1559 and EIP-7702 transactions
+RUSTSEC-2026-0596	crates.io	etherparse	0.14.0	0.14.4	MEDIUM	Out-of-bounds read when iterating over IPv6 extension headers of laxly parsed packets
+RUSTSEC-2026-0596	crates.io	etherparse	0.15.0-0	0.15.1	MEDIUM	Out-of-bounds read when iterating over IPv6 extension headers of laxly parsed packets
+RUSTSEC-2026-0596	crates.io	etherparse	0.16.0-0	0.16.1	MEDIUM	Out-of-bounds read when iterating over IPv6 extension headers of laxly parsed packets
+RUSTSEC-2026-0596	crates.io	etherparse	0.17.0-0	0.17.1	MEDIUM	Out-of-bounds read when iterating over IPv6 extension headers of laxly parsed packets
+RUSTSEC-2026-0596	crates.io	etherparse	0.18.0-0	0.18.3	MEDIUM	Out-of-bounds read when iterating over IPv6 extension headers of laxly parsed packets
+RUSTSEC-2026-0596	crates.io	etherparse	0.19.0-0	0.19.1	MEDIUM	Out-of-bounds read when iterating over IPv6 extension headers of laxly parsed packets
+RUSTSEC-2026-0596	crates.io	etherparse	0.20.0-0	0.20.4	MEDIUM	Out-of-bounds read when iterating over IPv6 extension headers of laxly parsed packets
+RUSTSEC-2026-0596	crates.io	etherparse	0.21.0-0	0.21.1	MEDIUM	Out-of-bounds read when iterating over IPv6 extension headers of laxly parsed packets
 RUSTSEC-2026-0221	crates.io	event-listener	5.1.0	5.4.2	MEDIUM	`event-listener` allows `!Send` tags to cross thread boundaries via `StackSlot`
 CVE-2020-36216	crates.io	eventio	0	0.5.1	MEDIUM	Data race in eventio
 CVE-2020-36216	crates.io	eventio	0.0.0-0	0.5.1	MEDIUM	Soundness issue: Input<R> can be misused to create data race to an object
@@ -56911,6 +57035,7 @@ CVE-2026-68523	crates.io	fulgur	0	0.19.0	HIGH	Fulgur: Unbounded page slicing fro
 CVE-2026-68523	crates.io	fulgur	0.0.0-0	0.19.0	MEDIUM	Unbounded page slicing from attacker-controlled CSS height causes denial of service
 CVE-2026-68537	crates.io	fulgur	0	0.26.0	HIGH	Fulgur: Non-painting replaced elements amplify to thousands of blank PDF pages (denial of service)
 CVE-2026-68537	crates.io	fulgur	0.0.0-0	0.26.0	MEDIUM	Non-painting replaced elements amplify to thousands of blank PDF pages (denial of service)
+CVE-2026-68539	crates.io	fulgur	0.4.4	0.28.0	HIGH	fulgur allows Unbounded string-set value accumulation causes memory/CPU exhaustion (denial of service)
 GHSA-cvmj-47v9-35m9	crates.io	fuser	0	0.16.0	HIGH	FUSE-Rust: Uninitalized memory read and leak caused by fuser crate
 RUSTSEC-2021-0154	crates.io	fuser	0.0.0-0	0.16.0	MEDIUM	Uninitalized memory read & leak caused by fuser crate
 CVE-2020-35915	crates.io	futures-intrusive	0	0.4.0	MEDIUM	Data races in futures-intrusive
@@ -57115,6 +57240,7 @@ CVE-2026-123604	crates.io	hickory-resolver	0.26.0-beta.1	0.26.2	HIGH	hickory-res
 CVE-2026-123606	crates.io	hickory-resolver	0.26.0-beta.1	0.26.2	MEDIUM	Recursor followed every glueless name server in a referral, with no per-query budget
 CVE-2026-93657	crates.io	hickory-resolver	0	0.26.2	HIGH	hickory-resolver: Resolver::lookup() and Resolver::lookup_ip() APIs obscure DNSSEC validation failures
 CVE-2026-93657	crates.io	hickory-resolver	0.0.0-0	0.26.2	MEDIUM	`Resolver::lookup` and `lookup_ip` returned records that failed DNSSEC validation
+RUSTSEC-2026-0619	crates.io	hipstr	0.5.0	0.8.1	MEDIUM	`Local` (`Rc`) backed strings and byte strings are `Send`, allowing data races
 GHSA-j8cj-hw74-64jv	crates.io	hivex	0.2.0	0.2.1	MEDIUM	Hive has Double-free and Use After Free Vulnerabilities
 RUSTSEC-2026-0029	crates.io	hivex	0.0.0-0	0.2.1	MEDIUM	Double-free and use-after-free for Hive
 GHSA-g433-pq76-6cmf	crates.io	hpke-rs	0	0.6.0	HIGH	Bug fixes in hpke-rs, hpke-rs-rust-crypto
@@ -57133,6 +57259,8 @@ GHSA-2625-rw7m-5q5x	crates.io	hubuum_client	0	0.6.1	LOW	Hubuum client library (R
 GHSA-f45q-w629-wr25	crates.io	hubuum_client	0.0.1	0.6.1	MEDIUM	Hubuum client library (Rust): Authenticated requests may escape the configured base path through redirects
 GHSA-qqc3-94qv-7fw3	crates.io	hubuum_client	0.3.0	0.6.1	MEDIUM	Hubuum client library (Rust): Configured custom transports may be bypassed, exposing credentials and network traffic
 RUSTSEC-2025-0170	crates.io	hugepage-rs	0.0.0-0	0.1.1	MEDIUM	`hugepage_rs::dealloc` may allow invalid memory deallocation from safe code
+RUSTSEC-2026-0597	crates.io	hugepage-rs	0.0.0-0	0.1.2	MEDIUM	`hugepage_rs::Box::new` may cause undefined behavior when initializing memory
+RUSTSEC-2026-0598	crates.io	hugepage-rs	0.0.0-0	0.1.2	MEDIUM	`hugepage_rs::alloc` may cause undefined behavior with zero-sized layouts from safe code
 GHSA-v33j-v3x4-42qg	crates.io	hurl	0	7.0.0	MEDIUM	Regex literal in Hurl files are not escaped when exported to HTML, allowing injections
 CVE-2016-10932	crates.io	hyper	0	0.9.4	MEDIUM	HTTPS MitM vulnerability due to lack of hostname verification
 CVE-2016-10932	crates.io	hyper	0.0.0-0	0.9.4	MEDIUM	HTTPS MitM vulnerability due to lack of hostname verification
@@ -57256,6 +57384,8 @@ CVE-2020-36449	crates.io	kekbit	0	0.3.4	HIGH	Command injection in kekbit
 CVE-2020-36449	crates.io	kekbit	0.0.0-0	0.3.4	MEDIUM	ShmWriter allows sending non-Send type across threads
 GHSA-725g-w329-g7qr	crates.io	kora-lib	0	2.0.5	MEDIUM	kora-lib: Token-2022 Transfer Fee Not Deducted During Payment Verification
 GHSA-x442-m7cc-hr92	crates.io	kora-lib	0	2.0.5	MEDIUM	kora-lib: Unrecognized Instruction Types Create Empty Stubs That Bypass Fee Payer Policy
+RUSTSEC-2026-0600	crates.io	kube-client	0.64.0	4.2.1	MEDIUM	`openssl-tls` trusts OpenSSL's default CA store in addition to the configured cluster CA
+RUSTSEC-2026-0600	crates.io	kube-client	5.0.0	5.2.0	MEDIUM	`openssl-tls` trusts OpenSSL's default CA store in addition to the configured cluster CA
 RUSTSEC-2026-0345	crates.io	kuva	0.1.5	0.3.1	MEDIUM	Untrusted labels can inject SVG attributes, CSS values, and terminal escape sequences
 RUSTSEC-2026-0345	crates.io	kuva	0.4.0	0.4.1	MEDIUM	Untrusted labels can inject SVG attributes, CSS values, and terminal escape sequences
 GHSA-3qx8-rv27-j6gp	crates.io	kvm-ioctls	0	0.19.1	MEDIUM	Undefined behaviour in `kvm_ioctls::ioctls::vm::VmFd::create_device`
@@ -57602,6 +57732,9 @@ GHSA-5pmw-9j92-3c4c	crates.io	openh264-sys2	0	0.8.0	HIGH	OpenH264 Rust API Openh
 RUSTSEC-2025-0008	crates.io	openh264-sys2	0.0.0-0	0.8.0	MEDIUM	Openh264 Decoding Functions Heap Overflow Vulnerability
 GHSA-8x3w-qj7j-gqhf	crates.io	openmls	0	0.7.2	HIGH	openmls has improper tag validation
 GHSA-qr9h-x63w-vqfm	crates.io	openmls	0	0.7.1	MEDIUM	OpenMLS improper persistence of the secret tree during message processing
+CVE-2026-121475	crates.io	openpgp-cert-d	0.0.0-0	0.3.5	MEDIUM	Following a symbolic-linked write lock file enables arbitrary file truncation
+CVE-2026-121476	crates.io	openpgp-cert-d	0.0.0-0	0.3.5	MEDIUM	Following symbolic links when updating certificates enables arbitrary file modification
+CVE-2026-121477	crates.io	openpgp-cert-d	0.0.0-0	0.3.5	MEDIUM	Following symbolic links when reading certificates enables information disclosure
 CVE-2016-10931	crates.io	openssl	0	0.9.0	HIGH	Improper Certificate Validation in openssl
 CVE-2016-10931	crates.io	openssl	0.0.0-0	0.9.0	MEDIUM	SSL/TLS MitM vulnerability due to insecure defaults
 CVE-2018-20997	crates.io	openssl	0.10.8	0.10.9	CRITICAL	Use after free in openssl
@@ -57717,6 +57850,10 @@ RUSTSEC-2024-0391	crates.io	paillier-zk	0.0.0-0	0.4.0	MEDIUM	Ambiguous challenge
 RUSTSEC-2025-0173	crates.io	pam-bindings	0.0.0-0	0.1.2	MEDIUM	`PamHandle::get_user` can cause an authentication bypass
 GHSA-vgmh-mqm4-8j88	crates.io	pared	0	0.4.0	MEDIUM	pared Vulnerable to Use After Free in `Parc` and `Prc` Due to Missing Lifetime Constraints
 RUSTSEC-2025-0016	crates.io	pared	0.0.0-0	0.4.0	MEDIUM	Use after free in `Parc` and `Prc` due to missing lifetime constraints
+CVE-2026-125651	crates.io	parquet	55.0.0	57.3.3	MEDIUM	Apache Arrow Rust: Bloom filters written as plaintext when writing encrypted Parquet
+CVE-2026-125651	crates.io	parquet	58.0.0	58.4.2	MEDIUM	Apache Arrow Rust: Bloom filters written as plaintext when writing encrypted Parquet
+CVE-2026-125651	crates.io	parquet	59.0.0	59.3.3	MEDIUM	Apache Arrow Rust: Bloom filters written as plaintext when writing encrypted Parquet
+CVE-2026-125651	crates.io	parquet	60.0.0	60.2.0	MEDIUM	Apache Arrow Rust: Bloom filters written as plaintext when writing encrypted Parquet
 GHSA-45w3-v3g4-54pm	crates.io	parsec-service	0.8.0	1.1.0	LOW	Chrono has potential segfault issue in SPIFFE authenticator
 GHSA-5x36-7567-3cw6	crates.io	partial_sort	0	0.2.0	MEDIUM	partial_sort contains Out-of-bounds Read in release mode
 RUSTSEC-2023-0016	crates.io	partial_sort	0.0.0-0	0.2.0	MEDIUM	Possible out-of-bounds read in release mode
@@ -58084,6 +58221,8 @@ GHSA-52xf-5p2m-9wrv	crates.io	s2n-tls	0	0.2.7	LOW	s2n-tls has a potentially obse
 GHSA-857q-xmph-p2v5	crates.io	s2n-tls	0	0.3.0	MEDIUM	s2n-tls's mTLS API ordering may skip client authentication
 GHSA-rp9h-rf7g-hwgr	crates.io	s2n-tls	0	0.3.7	LOW	s2n-tls has undefined behavior at process exit
 RUSTSEC-2026-0583	crates.io	sad-rsa	0.0.0-0	0.10.4	MEDIUM	Panics during RSA private-key construction, validation, or re-encoding
+RUSTSEC-2026-0621	crates.io	sad-rsa	0.0.0-0	0.10.6	MEDIUM	Panic in RSASSA-PSS verification with automatic salt length on small public keys
+RUSTSEC-2026-0622	crates.io	sad-rsa	0.0.0-0	0.10.6	MEDIUM	Timing side channel in RSA decryption: time depends on the leading zero bytes of the decrypted value
 CVE-2018-21000	crates.io	safe-transmute	0.4.0	0.10.1	CRITICAL	Heap overflow or corruption in safe-transmute
 GHSA-p4v8-jgcv-9g75	crates.io	safe_pqc_kyber	0	0.6.2	HIGH	safe_pqc_kyber leaks parts of secret keys
 RUSTSEC-2026-0308	crates.io	salsa	0.23.0	0.28.5	MEDIUM	Use-after-free in interned values and cached function results
@@ -58112,6 +58251,8 @@ RUSTSEC-2023-0070	crates.io	self_cell	0.0.0-0	0.10.3	MEDIUM	Insufficient covaria
 RUSTSEC-2023-0070	crates.io	self_cell	1.0.0	1.0.2	MEDIUM	Insufficient covariance check makes self_cell unsound
 GHSA-g27r-r6ph-vf5r	crates.io	sequoia-git	0	0.6.0	LOW	sequoia-git has broken hard revocation handling
 RUSTSEC-2026-0109	crates.io	sequoia-git	0.0.0-0	0.6.0	MEDIUM	Broken hard revocation handling
+CVE-2026-121473	crates.io	sequoia-net	0.0.0-0	0.32.0	MEDIUM	Unbounded download buffering enables denial of service via malicious HKP or WKD server
+CVE-2026-121474	crates.io	sequoia-net	0.0.0-0	0.32.0	MEDIUM	Following symbolic links when writing to a WKD enables arbitrary file truncation
 CVE-2023-53160	crates.io	sequoia-openpgp	0	1.1.1	LOW	sequoia-openpgp vulnerable to out-of-bounds array access leading to panic
 CVE-2023-53160	crates.io	sequoia-openpgp	0.0.0-0	1.1.1	MEDIUM	Out-of-bounds array access leads to panic
 CVE-2023-53160	crates.io	sequoia-openpgp	1.2.0	1.8.1	LOW	sequoia-openpgp vulnerable to out-of-bounds array access leading to panic
@@ -58119,6 +58260,13 @@ CVE-2023-53160	crates.io	sequoia-openpgp	1.9.0	1.16.0	LOW	sequoia-openpgp vulner
 CVE-2024-58261	crates.io	sequoia-openpgp	1.13.0	1.21.0	LOW	Low severity (DoS) vulnerability in sequoia-openpgp
 CVE-2025-67897	crates.io	sequoia-openpgp	0	2.1.0	MEDIUM	Sequoia PGP has Subtraction Overflow when aes_key_unwrap function is provided ciphertext that is too short
 CVE-2025-67897	crates.io	sequoia-openpgp	0.0.0-0	2.1.0	MEDIUM	Underflow in aes_key_unwrap function
+CVE-2026-115834	crates.io	sequoia-openpgp	0.0.0-0	2.5.0	MEDIUM	User IDs and notation data are displayed without escaping control characters
+CVE-2026-115835	crates.io	sequoia-openpgp	0.0.0-0	2.5.0	MEDIUM	ASCII armor parsing buffers a line without a length limit
+CVE-2026-115836	crates.io	sequoia-openpgp	0.0.0-0	2.5.0	MEDIUM	Tolerant ASCII armor parsing can select a different block than a strict parser
+CVE-2026-115837	crates.io	sequoia-openpgp	0.0.0-0	2.5.0	MEDIUM	Argon2 string-to-key parameters are not limited by StandardPolicy
+CVE-2026-115838	crates.io	sequoia-openpgp	0.0.0-0	2.5.0	MEDIUM	Ed25519 identity and other low-order public keys are accepted for signature verification
+CVE-2026-115839	crates.io	sequoia-openpgp	0.0.0-0	2.5.0	MEDIUM	RSA public keys with exponent 1 are accepted on the Nettle and OpenSSL backends
+CVE-2026-115841	crates.io	sequoia-openpgp	0.0.0-0	2.5.0	MEDIUM	Degenerate DSA keys are accepted on the Nettle and OpenSSL backends
 CVE-2024-58264	crates.io	serde-json-wasm	0	0.5.2	HIGH	serde-json-wasm stack overflow during recursive JSON parsing
 CVE-2024-58264	crates.io	serde-json-wasm	0.0.0-0	0.5.2	MEDIUM	Stack overflow during recursive JSON parsing
 CVE-2024-58264	crates.io	serde-json-wasm	1.0.0	1.0.1	HIGH	serde-json-wasm stack overflow during recursive JSON parsing
@@ -58218,6 +58366,9 @@ CVE-2024-46488	crates.io	sqlite-vec	0	0.1.3	HIGH	Heap-based Buffer Overflow in s
 CVE-2023-42454	crates.io	sqlpage	0	0.11.1	CRITICAL	SQLpage vulnerable to public exposure of database credentials
 GHSA-xmrp-424f-vfpx	crates.io	sqlx	0	0.8.1	MEDIUM	SQLx Binary Protocol Misinterpretation caused by Truncating or Overflowing Casts
 RUSTSEC-2024-0363	crates.io	sqlx	0.0.0-0	0.8.1	MEDIUM	Binary Protocol Misinterpretation caused by Truncating or Overflowing Casts
+CVE-2026-115837	crates.io	sqz	0.0.0-0	0.2.0	MEDIUM	Argon2 string-to-key parameters are not limited by StandardPolicy
+CVE-2026-121478	crates.io	sqz	0.0.0-0	0.2.0	MEDIUM	Unescaped control characters in user IDs enable terminal output spoofing
+CVE-2026-121479	crates.io	sqz	0.0.0-0	0.2.0	MEDIUM	Improper quoting of command arguments in hints enables command injection
 RUSTSEC-2026-0267	crates.io	stable-vec	0.0.0-0	0.4.3	MEDIUM	Panic-safety unsoundness in `BitVecCore::clear` (double-free / use-after-free)
 CVE-2020-35895	crates.io	stack	0	0.3.1	CRITICAL	Out-of-bounds write in stack
 CVE-2020-35895	crates.io	stack	0.0.0-0	0.3.1	MEDIUM	Missing check in ArrayVec leads to out-of-bounds write.
@@ -58926,6 +59077,7 @@ RUSTSEC-2024-0020	crates.io	whoami	0.5.3	1.5.0	MEDIUM	Stack buffer overflow with
 CVE-2026-54136	crates.io	windmill-api	0	1.715.0	MEDIUM	Windmill: Resource-scoped API tokens can read script contents outside their allowed path via scripts/list_search
 GHSA-x4mq-m75f-mx8m	crates.io	windows	0.1.2	0.32.0	CRITICAL	Delegate functions are missing `Send` bound
 RUSTSEC-2022-0008	crates.io	windows	0.1.2	0.32.0	MEDIUM	Delegate functions are missing `Send` bound
+RUSTSEC-2026-0601	crates.io	wsts	0.0.0-0	15.0.1	MEDIUM	FROST coordinator accepts unvalidated DKG polynomial commitments
 RUSTSEC-2026-0312	crates.io	x509-validator	0.0.0-0	0.3.1	MEDIUM	Excluded iPAddress name constraints with an all-zero mask are not applied
 CVE-2020-36205	crates.io	xcb	0	1.0.0	MEDIUM	Memory handling issues in xcb
 CVE-2020-36205	crates.io	xcb	0.0.0-0	1.0.0	MEDIUM	Soundness issue with base::Error
@@ -58936,6 +59088,7 @@ RUSTSEC-2025-0051	crates.io	xcb	0.0.0-0	1.6.0	MEDIUM	`xcb::Connection::connect_t
 GHSA-9cc5-2pq7-hfj8	crates.io	xmas-elf	0	0.10	MEDIUM	xmas-elf potential out-of-bounds read with a malformed ELF file and the HashTable API.
 RUSTSEC-2025-0018	crates.io	xmas-elf	0.0.0-0	0.10.0	MEDIUM	Potential out-of-bounds read with a malformed ELF file and the HashTable API.
 CVE-2023-34411	crates.io	xml-rs	0.8.9	0.8.14	HIGH	xml-rs vulnerable to denial of service via invalid token in XML document
+CVE-2026-61727	crates.io	xmloxide	0.0.0-0	0.4.4	MEDIUM	Stack overflow from unbounded recursion in DTD content-model parsing
 GHSA-66fw-43h8-f8p3	crates.io	xmp_toolkit	0	1.9.0	LOW	XMP Toolkit's `XmpFile::close` can trigger undefined behavior
 RUSTSEC-2024-0360	crates.io	xmp_toolkit	0.0.0-0	1.9.0	MEDIUM	`XmpFile::close` can trigger UB
 GHSA-gv7f-5qqh-vxfx	crates.io	xous	0	0.9.51	LOW	xous has unsound usages of `core::slice::from_raw_parts`
@@ -63538,6 +63691,7 @@ CVE-2021-3820	npm	i	0	0.3.7	HIGH	inflect vulnerable to Inefficient Regular Expre
 CVE-2016-10524	npm	i18n-node-angular	0	1.4.0	HIGH	Denial of Service and Content Injection in i18n-node-angular
 CVE-2017-16008	npm	i18next	0	1.10.3	MEDIUM	Cross-Site Scripting in i18next
 CVE-2017-16010	npm	i18next	2.0.0	3.4.4	MEDIUM	Cross-Site Scripting in i18next
+CVE-2026-63402	npm	i18next	0	26.3.4	MEDIUM	i18next deepExtend recurses into inherited built-ins, allowing corruption of shared built-in objects (DoS)
 CVE-2026-41693	npm	i18next-fs-backend	0	2.6.4	HIGH	i18next-fs-backend: Path traversal via unsanitised lng/ns allows arbitrary file read/overwrite
 CVE-2026-48713	npm	i18next-fs-backend	0	2.6.6	CRITICAL	i18next-fs-backend vulnerable to prototype pollution via crafted missing-key string
 CVE-2026-105800	npm	i18next-http-backend	0	4.0.2	LOW	i18next-http-backend incomplete URL validation permits SSRF
@@ -63616,6 +63770,7 @@ CVE-2022-39266	npm	isolated-vm	0	4.3.7	CRITICAL	isolated-vm has vulnerable Cache
 CVE-2021-30483	npm	isomorphic-git	0	1.8.2	MEDIUM	Directory Traversal in isomorphic-git
 CVE-2026-63395	npm	isomorphic-git	0	1.38.6	HIGH	isomorphic-git: Arbitrary file write outside of working tree via directory symlink during checkout (potential RCE)
 CVE-2026-63475	npm	isomorphic-git	0	1.38.6	MEDIUM	isomorphic-git: Circular symbolic references cause non-terminating resolution (DoS)
+CVE-2026-63476	npm	isomorphic-git	0	1.38.6	MEDIUM	isomorphic-git allows unbounded memory allocation from attacker-controlled delta target size (DoS)
 CVE-2026-63478	npm	isomorphic-git	0	1.38.6	MEDIUM	isomorphic-git: Path traversal via a ".." tree-entry name writes files outside the working directory on clone/checkout
 CVE-2021-32860	npm	izimodal	0	1.6.1	MEDIUM	iziModal Cross-site Scripting vulnerability
 CVE-2023-23635	npm	jellyfin-web	10.8.0	10.8.4	MEDIUM	Jellyfin Web Cross-Site Scripting (XSS) via Collection Name
@@ -65366,7 +65521,7 @@ CVE-2026-77366	npm	obsidian-tc	0	1.3.1	CRITICAL	obsidian-tc tokens can access ar
 CVE-2024-34712	npm	oceanic.js	0	1.10.4	MEDIUM	Oceanic allows unsanitized user input to lead to path traversal in URLs
 CVE-2023-50728	npm	octokit	0	3.1.2	HIGH	Unauthenticated Denial of Service in the octokit/webhooks library
 CVE-2026-113787	npm	odf-kit	0.6.0	0.14.2	MEDIUM	odf-kit: HTML injection leading to XSS in odtToHtml() and odsToHtml() via unescaped style attribute values
-GHSA-2rqm-h6hv-g79v	npm	odf-kit	0.9.8	0.14.2	MEDIUM	odf-kit has HTML injection leading to XSS in odsToHtml() via unescaped style attribute values
+CVE-2026-134010	npm	odf-kit	0.9.8	0.14.2	MEDIUM	odf-kit has HTML injection leading to XSS in odsToHtml() via unescaped style attribute values
 CVE-2021-4260	npm	oils	0	8.0.0	MEDIUM	Oils JS vulnerable to Open Redirect
 CVE-2025-7339	npm	on-headers	0	1.1.0	LOW	on-headers is vulnerable to http response header manipulation
 CVE-2026-32306	npm	oneuptime	0	10.0.23	CRITICAL	OneUptime ClickHouse SQL Injection via Aggregate Query Parameters
@@ -66829,6 +66984,7 @@ CVE-2023-22493	npm	rsshub	0	1.0.0-master.a66cbcf	HIGH	RSSHub SSRF vulnerability
 CVE-2023-26491	npm	rsshub	0	1.0.0-master.c910c4d	MEDIUM	rsshub vulnerable to Cross-site Scripting via unvalidated URL parameters
 CVE-2024-27926	npm	rsshub	1.0.0-master.cbbd829	1.0.0-master.d8ca915	MEDIUM	RSSHub Cross-site Scripting vulnerability caused by internal media proxy
 CVE-2024-27927	npm	rsshub	0	1.0.0-master.a429472	MEDIUM	RSSHub vulnerable to Server-Side Request Forgery
+CVE-2026-59726	npm	ruflo	0	3.16.3	CRITICAL	ruflo MCP bridge allows unauthenticated remote code execution in default Docker Compose deployments
 CVE-2026-39371	npm	rwsdk	1.0.0-beta.50	1.0.6	HIGH	RedwoodSDK has a CSRF vulnerability in server function dispatch via GET requests
 CVE-2026-42190	npm	rwsdk	1.0.0-beta.50	1.2.3	MEDIUM	RedwoodSDK has Same-site CSRF through lack of origin validation in its server actions
 GHSA-4rj4-rcrq-gr92	npm	safari-mcp	0	2.22.15	MEDIUM	Safari MCP: JavaScript injection through single-quoted tool arguments (backslash not escaped)
